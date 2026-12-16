@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="title desc">
+  <title id="title">About Muhammad Iqbal Tri Mulyono</title>
+  <desc id="desc">I'm Iqbal, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs. My work spans web and mobile applications, operational systems, and data analytics.</desc>
+
+  <defs>
+    <linearGradient id="about-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06110D"/>
+      <stop offset="55%" stop-color="#0A1D17"/>
+      <stop offset="100%" stop-color="#102921"/>
+    </linearGradient>
+
+    <linearGradient id="about-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#1C4638" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <radialGradient id="about-glow" cx="85%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06110D" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="about-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#34D399" stroke-width="0.5" stroke-opacity="0.08"/>
+    </pattern>
+
+    <clipPath id="about-clip">
+      <rect x="1" y="1" width="1198" height="234" rx="16"/>
+    </clipPath>
+
+    <filter id="dot-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace; }
+
+    .ping { transform-origin: 50px 36px; animation: pingAnim 3s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .scan-edge { animation: edgeSweep 8.5s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+    .wave-dash { stroke-dasharray: 18 10; animation: waveFlow 3.4s linear infinite; }
+
+    .row-1 { animation: rowPulse1 9s ease-in-out infinite; }
+    .row-2 { animation: rowPulse2 9s ease-in-out infinite; }
+    .row-3 { animation: rowPulse3 9s ease-in-out infinite; }
+
+    .led-1 { animation: ledPulse1 9s ease-in-out infinite; }
+    .led-2 { animation: ledPulse2 9s ease-in-out infinite; }
+    .led-3 { animation: ledPulse3 9s ease-in-out infinite; }
+
+    @keyframes pingAnim {
+      0% { transform: scale(1); opacity: 0.75; }
+      70%, 100% { transform: scale(2.6); opacity: 0; }
+    }
+    @keyframes edgeSweep {
+      0% { transform: translateX(-220px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @keyframes waveFlow {
+      from { stroke-dashoffset: 56; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes rowPulse1 {
+      0%, 4%, 29% { stroke: #34D399; stroke-opacity: 0.8; fill: #0E271F; }
+      35%, 96%, 100% { stroke: #1B4235; stroke-opacity: 0.7; fill: #091914; }
+    }
+    @keyframes rowPulse2 {
+      0%, 31%, 68%, 100% { stroke: #1B4235; stroke-opacity: 0.7; fill: #091914; }
+      36%, 62% { stroke: #34D399; stroke-opacity: 0.8; fill: #0E271F; }
+    }
+    @keyframes rowPulse3 {
+      0%, 64%, 100% { stroke: #1B4235; stroke-opacity: 0.7; fill: #091914; }
+      69%, 95% { stroke: #34D399; stroke-opacity: 0.8; fill: #0E271F; }
+    }
+
+    @keyframes ledPulse1 {
+      0%, 4%, 29% { fill: #6EE7B7; opacity: 1; }
+      35%, 96%, 100% { fill: #285C49; opacity: 0.6; }
+    }
+    @keyframes ledPulse2 {
+      0%, 31%, 68%, 100% { fill: #285C49; opacity: 0.6; }
+      36%, 62% { fill: #6EE7B7; opacity: 1; }
+    }
+    @keyframes ledPulse3 {
+      0%, 64%, 100% { fill: #285C49; opacity: 0.6; }
+      69%, 95% { fill: #6EE7B7; opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#about-clip)">
+    <rect x="0" y="0" width="1200" height="236" fill="url(#about-bg)"/>
+    <rect x="0" y="0" width="1200" height="236" fill="url(#about-grid)"/>
+    <rect x="0" y="0" width="1200" height="236" fill="url(#about-glow)"/>
+
+    <!-- Subtle top-edge kinetic light -->
+    <rect class="scan-edge" x="0" y="1" width="180" height="1.8" fill="url(#sheen)"/>
+
+    <!-- Minimal corner ticks -->
+    <g stroke="#34D399" stroke-opacity="0.38" stroke-width="1.2" fill="none">
+      <path d="M 18 32 V 18 H 32"/>
+      <path d="M 1168 18 H 1182 V 32"/>
+      <path d="M 18 204 V 218 H 32"/>
+      <path d="M 1168 218 H 1182 V 204"/>
+    </g>
+
+    <!-- LEFT EDITORIAL BIO -->
+    <circle class="ping" cx="50" cy="36" r="2.8" fill="none" stroke="#34D399" stroke-width="1.1"/>
+    <circle cx="50" cy="36" r="2.8" fill="#34D399" filter="url(#dot-glow)"/>
+    <text x="64" y="40" class="mono" fill="#6EE7B7" font-size="10.5" font-weight="600" letter-spacing="2.2">00 // PROFILE OVERVIEW</text>
+    <line x1="44" y1="54" x2="774" y2="54" stroke="#183A2E" stroke-width="1"/>
+
+    <text x="44" y="92" class="sans" fill="#D5E5DC" font-size="16" font-weight="400">
+      I'm <tspan fill="#FFFFFF" font-weight="600">Iqbal</tspan>, a <tspan fill="#6EE7B7" font-weight="500">Full Stack Developer</tspan>, <tspan fill="#6EE7B7" font-weight="500">Mobile Developer</tspan>, and <tspan fill="#6EE7B7" font-weight="500">Data Analyst</tspan>.
+    </text>
+    <text x="44" y="117" class="sans" fill="#C4D8CD" font-size="15.5" font-weight="400">
+      I build useful, reliable digital products that connect thoughtful design with real business needs.
+    </text>
+
+    <text x="44" y="160" class="sans" fill="#95B3A3" font-size="15" font-weight="400">
+      My work spans web and mobile applications, operational systems, and data analytics — from
+    </text>
+    <text x="44" y="184" class="sans" fill="#95B3A3" font-size="15" font-weight="400">
+      simplifying everyday workflows to turning business data into clear, actionable insights.
+    </text>
+
+    <!-- Vertical architectural divider -->
+    <line x1="806" y1="26" x2="806" y2="210" stroke="#1A3F32" stroke-width="1"/>
+
+    <!-- RIGHT TELEMETRY FOCUS PANEL -->
+    <text x="836" y="40" class="mono" fill="#6F9685" font-size="10" font-weight="600" letter-spacing="2.2">SYSTEM FOCUS</text>
+    <!-- Live emerald micro-waveform -->
+    <path class="wave-dash" d="M 1094 36 L 1106 36 L 1112 29 L 1118 42 L 1124 33 L 1130 36 L 1154 36" fill="none" stroke="#34D399" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Telemetry Row 1 -->
+    <g transform="translate(836, 58)">
+      <rect class="row-1" x="0" y="0" width="320" height="40" rx="9" fill="#091914" stroke="#1B4235" stroke-width="1"/>
+      <circle class="led-1" cx="18" cy="20" r="3" fill="#6EE7B7"/>
+      <text x="32" y="24" class="sans" fill="#E6F2EC" font-size="13" font-weight="500">Operational Systems</text>
+      <text x="304" y="24" class="mono" fill="#6EE7B7" font-size="10" text-anchor="end" letter-spacing="1.2">ERP · SFA</text>
+    </g>
+
+    <!-- Telemetry Row 2 -->
+    <g transform="translate(836, 108)">
+      <rect class="row-2" x="0" y="0" width="320" height="40" rx="9" fill="#091914" stroke="#1B4235" stroke-width="1"/>
+      <circle class="led-2" cx="18" cy="20" r="3" fill="#285C49"/>
+      <text x="32" y="24" class="sans" fill="#E6F2EC" font-size="13" font-weight="500">Cross-Platform Apps</text>
+      <text x="304" y="24" class="mono" fill="#6EE7B7" font-size="10" text-anchor="end" letter-spacing="1.2">FLUTTER</text>
+    </g>
+
+    <!-- Telemetry Row 3 -->
+    <g transform="translate(836, 158)">
+      <rect class="row-3" x="0" y="0" width="320" height="40" rx="9" fill="#091914" stroke="#1B4235" stroke-width="1"/>
+      <circle class="led-3" cx="18" cy="20" r="3" fill="#285C49"/>
+      <text x="32" y="24" class="sans" fill="#E6F2EC" font-size="13" font-weight="500">Decision Intelligence</text>
+      <text x="304" y="24" class="mono" fill="#6EE7B7" font-size="10" text-anchor="end" letter-spacing="1.2">BI · PY · VBA</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="234" rx="16" fill="none" stroke="url(#about-border)" stroke-width="1"/>
+</svg>

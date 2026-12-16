@@ -14,40 +14,17 @@
 
 ## About
 
-I'm **Iqbal**, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs.
-
-My work spans web and mobile applications, operational systems, and data analytics &middot; from simplifying everyday workflows to turning business data into clear, actionable insights.
+<p align="center">
+  <img src="assets/profile-about.svg" width="100%" alt="I'm Iqbal, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs." />
+</p>
 
 <br />
 
 ## Areas of practice
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>01 &nbsp; Web &amp; Business Systems</h3>
-<p>Web applications and backend services for everyday operations, including ERP, SFA, budgeting, approval workflows, and automation.</p>
-<p><sub>LARAVEL / PHP / JAVASCRIPT / REST API</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>02 &nbsp; Mobile Applications</h3>
-<p>Cross-platform applications with clear interfaces and reliable connections to business systems.</p>
-<p><sub>FLUTTER / DART / MOBILE UI</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>03 &nbsp; Data &amp; Analytics</h3>
-<p>Dashboards, reporting, and automation that make complex business data easier to understand and use.</p>
-<p><sub>EXCEL / POWER BI / POWER PIVOT / PYTHON / VBA</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3>04 &nbsp; Interface &amp; Visual Design</h3>
-<p>Considered interfaces and visual identities that balance clarity, usability, and character.</p>
-<p><sub>FIGMA / PHOTOSHOP / ILLUSTRATOR / UI &amp; UX</sub></p>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/profile-practice.svg" width="100%" alt="Areas of practice: 01 Web & Business Systems, 02 Mobile Applications, 03 Data & Analytics, 04 Interface & Visual Design" />
+</p>
 
 <br />
 

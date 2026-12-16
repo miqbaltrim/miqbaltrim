@@ -1,0 +1,477 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1440" viewBox="0 0 1200 1440" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Iqbal Tri Mulyono — Full Stack Developer, Mobile Developer &amp; Data Analyst</title>
+  <desc id="desc">Unified obsidian-emerald futuristic profile showcase featuring overview, areas of practice, technical tools, and working principles.</desc>
+
+  <defs>
+    <!-- Continuous full-height obsidian-emerald canvas -->
+    <linearGradient id="canvas-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050F0B"/>
+      <stop offset="32%" stop-color="#091C15"/>
+      <stop offset="68%" stop-color="#0D261D"/>
+      <stop offset="100%" stop-color="#06140F"/>
+    </linearGradient>
+
+    <!-- Crisp outer architectural border -->
+    <linearGradient id="canvas-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#1B4637" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#1A4234" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Organic ambient emerald light fields across the seamless canvas -->
+    <radialGradient id="aurora-hero" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.2"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#050F0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="aurora-mid" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.11"/>
+      <stop offset="60%" stop-color="#064E3B" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#050F0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="aurora-low" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#050F0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Orbital & spline gradients -->
+    <linearGradient id="arc-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.44"/>
+    </linearGradient>
+
+    <linearGradient id="arc-b" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.36"/>
+    </linearGradient>
+
+    <linearGradient id="area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A7F3D0" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1B4637" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.12"/>
+    </linearGradient>
+
+    <linearGradient id="flow-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <clipPath id="canvas-clip">
+      <rect x="1" y="1" width="1198" height="1438" rx="18"/>
+    </clipPath>
+
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+
+    .aurora-breathe { transform-origin: 980px 152px; animation: breathe 8s ease-in-out infinite; }
+    .ring-rotate { transform-origin: 980px 152px; animation: spinCW 48s linear infinite; }
+    .core-breathe { transform-origin: 980px 152px; animation: corePulse 5.5s ease-in-out infinite; }
+    .top-sheen { animation: sheenMove 10s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+
+    .layer-top { animation: floatTop 5.4s ease-in-out infinite; }
+    .layer-mid { animation: floatMid 5.4s ease-in-out infinite; }
+    .phone-float { animation: phoneHover 6s ease-in-out infinite; }
+    .ui-card-1 { animation: cardSlide 4.6s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+    .ui-card-2 { animation: cardSlide 4.6s cubic-bezier(0.65, 0, 0.35, 1) 0.5s infinite; }
+    .area-pulse { animation: areaBreathe 5.5s ease-in-out infinite; }
+    .design-cw { transform-origin: 0px 0px; animation: spinCW 22s linear infinite; }
+    .design-ccw { transform-origin: 0px 0px; animation: spinCCW 16s linear infinite; }
+    .diamond-pulse { transform-origin: 0px 0px; animation: pulseD 4.8s ease-in-out infinite; }
+
+    .p-node-1 { animation: pNode1 9s ease-in-out infinite; }
+    .p-node-2 { animation: pNode2 9s ease-in-out infinite; }
+    .p-node-3 { animation: pNode3 9s ease-in-out infinite; }
+
+    @keyframes breathe { 0%, 100% { opacity: 0.82; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes corePulse { 0%, 100% { opacity: 0.78; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+    @keyframes sheenMove { 0% { transform: translateX(-240px); opacity: 0; } 18% { opacity: 1; } 78% { opacity: 1; } 100% { transform: translateX(1240px); opacity: 0; } }
+    @keyframes floatTop { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes floatMid { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    @keyframes phoneHover { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    @keyframes cardSlide { 0%, 100% { transform: translateX(0px); opacity: 0.72; } 50% { transform: translateX(4px); opacity: 1; } }
+    @keyframes areaBreathe { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+    @keyframes pulseD { 0%, 100% { transform: scale(1); opacity: 0.85; } 50% { transform: scale(1.1); opacity: 1; } }
+
+    @keyframes pNode1 { 0%, 5%, 28% { fill: #A7F3D0; } 35%, 95%, 100% { fill: #2B6550; } }
+    @keyframes pNode2 { 0%, 30%, 66%, 100% { fill: #2B6550; } 38%, 58% { fill: #A7F3D0; } }
+    @keyframes pNode3 { 0%, 62%, 100% { fill: #2B6550; } 70%, 92% { fill: #A7F3D0; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#canvas-clip)">
+    <!-- Single Continuous Futuristic Emerald Canvas -->
+    <rect x="0" y="0" width="1200" height="1440" fill="url(#canvas-bg)"/>
+
+    <!-- Ambient Emerald Aurora Pools -->
+    <circle class="aurora-breathe" cx="980" cy="152" r="320" fill="url(#aurora-hero)"/>
+    <circle cx="160" cy="680" r="360" fill="url(#aurora-mid)"/>
+    <circle cx="1040" cy="1120" r="380" fill="url(#aurora-low)"/>
+
+    <!-- Top Specular Light Sweep -->
+    <rect class="top-sheen" x="0" y="1" width="240" height="1.6" fill="url(#sheen)"/>
+
+    <!-- =================================================================== -->
+    <!-- ZONE 1: HERO (y = 0 .. 292)                                         -->
+    <!-- =================================================================== -->
+    <text x="64" y="122" class="sans" fill="#F4F8F6" font-size="44" font-weight="600" letter-spacing="-0.9">Muhammad Iqbal Tri Mulyono</text>
+
+    <text x="64" y="162" class="sans" fill="#6EE7B7" font-size="15.5" font-weight="500" letter-spacing="0.35">
+      Full Stack Developer <tspan fill="#356855">&#160;&#183;&#160;</tspan> Mobile Developer <tspan fill="#356855">&#160;&#183;&#160;</tspan> Data Analyst
+    </text>
+
+    <line x1="64" y1="190" x2="116" y2="190" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+
+    <text x="64" y="224" class="sans" fill="#9BB5A8" font-size="16" font-weight="400" letter-spacing="0.15">
+      Crafting digital products with purpose and precision.
+    </text>
+
+    <!-- Sculptural Animated Emerald Orbital Sphere -->
+    <g>
+      <circle cx="980" cy="152" r="106" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="980" cy="152" r="72" fill="none" stroke="#34D399" stroke-opacity="0.2" stroke-width="1"/>
+      <circle class="ring-rotate" cx="980" cy="152" r="106" fill="none" stroke="#6EE7B7" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="36 48 12 64" stroke-linecap="round"/>
+
+      <g transform="rotate(-24 980 152)">
+        <ellipse cx="980" cy="152" rx="110" ry="37" fill="none" stroke="url(#arc-a)" stroke-width="1.1"/>
+        <circle r="2.6" fill="#A7F3D0" filter="url(#glow)">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 870 152 A 110 37 0 1 0 1090 152 A 110 37 0 1 0 870 152"/>
+        </circle>
+      </g>
+
+      <g transform="rotate(24 980 152)">
+        <ellipse cx="980" cy="152" rx="110" ry="37" fill="none" stroke="url(#arc-b)" stroke-width="1.1"/>
+        <circle r="2.3" fill="#34D399" filter="url(#glow)">
+          <animateMotion dur="13s" repeatCount="indefinite" path="M 1090 152 A 110 37 0 1 1 870 152 A 110 37 0 1 1 1090 152"/>
+        </circle>
+      </g>
+
+      <g class="core-breathe">
+        <circle cx="980" cy="152" r="14" fill="#10B981" fill-opacity="0.18" filter="url(#glow)"/>
+        <polygon points="980,143 989,152 980,161 971,152" fill="#A7F3D0" fill-opacity="0.92"/>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- ZONE 2: ABOUT (y = 292 .. 436)                                      -->
+    <!-- =================================================================== -->
+    <line x1="64" y1="292" x2="1136" y2="292" stroke="url(#rule-grad)" stroke-width="1"/>
+
+    <g transform="translate(64, 336)">
+      <text x="0" y="0" class="sans" fill="#E3EFE8" font-size="15.5" font-weight="400">
+        I'm <tspan fill="#FFFFFF" font-weight="600">Iqbal</tspan>, a&#160;<tspan fill="#6EE7B7" font-weight="500">Full Stack Developer</tspan>,&#160;<tspan fill="#6EE7B7" font-weight="500">Mobile Developer</tspan>,
+      </text>
+      <text x="0" y="25" class="sans" fill="#C4D8CD" font-size="15" font-weight="400">
+        and&#160;<tspan fill="#6EE7B7" font-weight="500">Data Analyst</tspan>. I build useful, reliable digital products that
+      </text>
+      <text x="0" y="50" class="sans" fill="#C4D8CD" font-size="15" font-weight="400">
+        connect thoughtful design with real business needs.
+      </text>
+    </g>
+
+    <line x1="598" y1="324" x2="598" y2="404" stroke="#183A2E" stroke-width="1"/>
+
+    <g transform="translate(632, 336)">
+      <text x="0" y="0" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        My work spans web and mobile applications, operational systems,
+      </text>
+      <text x="0" y="25" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        and data analytics — from simplifying everyday workflows to
+      </text>
+      <text x="0" y="50" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        turning business data into clear, actionable insights.
+      </text>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- ZONE 3: AREAS OF PRACTICE (y = 436 .. 852, Open Architectural Grid) -->
+    <!-- =================================================================== -->
+    <line x1="64" y1="436" x2="1136" y2="436" stroke="url(#rule-grad)" stroke-width="1"/>
+
+    <text x="64" y="478" class="sans" fill="#6EE7B7" font-size="12" font-weight="600" letter-spacing="2.2">AREAS OF PRACTICE</text>
+
+    <!-- Internal Open Cross Dividers (No Heavy Card Walls) -->
+    <line x1="598" y1="504" x2="598" y2="824" stroke="#173A2E" stroke-width="1"/>
+    <line x1="64" y1="666" x2="1136" y2="666" stroke="#173A2E" stroke-width="1"/>
+
+    <!-- Top-Left: Web & Business Systems -->
+    <g transform="translate(64, 514)">
+      <text x="0" y="20" class="sans" fill="#F4F8F6" font-size="20" font-weight="600" letter-spacing="-0.3">Web &amp; Business Systems</text>
+      <text x="0" y="52" class="sans" fill="#9EB9AA" font-size="14">Web applications and backend services for</text>
+      <text x="0" y="74" class="sans" fill="#9EB9AA" font-size="14">everyday operations — ERP, SFA, budgeting,</text>
+      <text x="0" y="96" class="sans" fill="#9EB9AA" font-size="14">approval workflows, and automation.</text>
+      <text x="0" y="130" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+        Laravel <tspan fill="#336251">&#160;&#183;&#160;</tspan> PHP <tspan fill="#336251">&#160;&#183;&#160;</tspan> JavaScript <tspan fill="#336251">&#160;&#183;&#160;</tspan> REST API
+      </text>
+      <!-- Animated Isometric Architecture -->
+      <g transform="translate(442, 62)">
+        <polygon points="0,12 42,32 0,52 -42,32" fill="#0A241C" fill-opacity="0.7" stroke="#1F5241" stroke-width="1"/>
+        <g class="layer-mid">
+          <polygon points="0,-5 42,15 0,35 -42,15" fill="#0E3025" fill-opacity="0.75" stroke="#2D755C" stroke-width="1.1"/>
+        </g>
+        <g class="layer-top">
+          <polygon points="0,-22 42,-2 0,18 -42,-2" fill="#10B981" fill-opacity="0.16" stroke="#6EE7B7" stroke-width="1.3"/>
+          <circle cx="0" cy="-2" r="2.8" fill="#A7F3D0" filter="url(#glow)"/>
+        </g>
+        <circle r="2.2" fill="#6EE7B7" filter="url(#glow)">
+          <animateMotion dur="5.2s" repeatCount="indefinite" path="M 0 -22 L 42 -2 L 0 18 L -42 -2 Z"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Top-Right: Mobile Applications -->
+    <g transform="translate(632, 514)">
+      <text x="0" y="20" class="sans" fill="#F4F8F6" font-size="20" font-weight="600" letter-spacing="-0.3">Mobile Applications</text>
+      <text x="0" y="52" class="sans" fill="#9EB9AA" font-size="14">Cross-platform applications with clear</text>
+      <text x="0" y="74" class="sans" fill="#9EB9AA" font-size="14">interfaces and reliable connections to</text>
+      <text x="0" y="96" class="sans" fill="#9EB9AA" font-size="14">core business systems.</text>
+      <text x="0" y="130" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+        Flutter <tspan fill="#336251">&#160;&#183;&#160;</tspan> Dart <tspan fill="#336251">&#160;&#183;&#160;</tspan> Mobile UI
+      </text>
+      <!-- Animated Floating Mobile UI -->
+      <g transform="translate(446, 62)">
+        <g class="phone-float">
+          <circle cx="0" cy="0" r="44" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="1"/>
+          <rect x="-22" y="-39" width="44" height="78" rx="9" fill="#091E17" stroke="#6EE7B7" stroke-opacity="0.65" stroke-width="1.2"/>
+          <line x1="-6" y1="-31" x2="6" y2="-31" stroke="#2C6B54" stroke-width="1.5" stroke-linecap="round"/>
+          <rect class="ui-card-1" x="-14" y="-20" width="28" height="15" rx="3.5" fill="#10B981" fill-opacity="0.24" stroke="#6EE7B7" stroke-width="0.9"/>
+          <rect class="ui-card-2" x="-14" y="0" width="22" height="11" rx="3" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="0.8"/>
+          <rect x="-14" y="16" width="28" height="7" rx="2.5" fill="#163E30"/>
+          <circle r="2.3" fill="#A7F3D0" filter="url(#glow)">
+            <animateMotion dur="7s" repeatCount="indefinite" path="M -44 0 A 44 44 0 1 0 44 0 A 44 44 0 1 0 -44 0"/>
+          </circle>
+        </g>
+      </g>
+    </g>
+
+    <!-- Bottom-Left: Data & Analytics -->
+    <g transform="translate(64, 692)">
+      <text x="0" y="20" class="sans" fill="#F4F8F6" font-size="20" font-weight="600" letter-spacing="-0.3">Data &amp; Analytics</text>
+      <text x="0" y="52" class="sans" fill="#9EB9AA" font-size="14">Dashboards, reporting, and automation</text>
+      <text x="0" y="74" class="sans" fill="#9EB9AA" font-size="14">that make complex business data easier</text>
+      <text x="0" y="96" class="sans" fill="#9EB9AA" font-size="14">to understand and act on.</text>
+      <text x="0" y="130" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+        Excel <tspan fill="#336251">&#160;&#183;&#160;</tspan> Power BI <tspan fill="#336251">&#160;&#183;&#160;</tspan> Power Pivot <tspan fill="#336251">&#160;&#183;&#160;</tspan> Python <tspan fill="#336251">&#160;&#183;&#160;</tspan> VBA
+      </text>
+      <!-- Animated Spline Chart -->
+      <g transform="translate(384, 24)">
+        <line x1="0" y1="68" x2="114" y2="68" stroke="#1E4B3B" stroke-width="1"/>
+        <line x1="0" y1="38" x2="114" y2="38" stroke="#183A2E" stroke-width="0.8" stroke-dasharray="3 5"/>
+        <path class="area-pulse" d="M 4 58 C 22 52, 32 24, 52 32 C 72 40, 86 10, 110 14 L 110 68 L 4 68 Z" fill="url(#area-grad)"/>
+        <path d="M 4 58 C 22 52, 32 24, 52 32 C 72 40, 86 10, 110 14" fill="none" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round"/>
+        <circle r="3.2" fill="#ECFDF5" filter="url(#glow)">
+          <animateMotion dur="5.8s" repeatCount="indefinite" path="M 4 58 C 22 52, 32 24, 52 32 C 72 40, 86 10, 110 14"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Bottom-Right: Interface & Visual Design -->
+    <g transform="translate(632, 692)">
+      <text x="0" y="20" class="sans" fill="#F4F8F6" font-size="20" font-weight="600" letter-spacing="-0.3">Interface &amp; Visual Design</text>
+      <text x="0" y="52" class="sans" fill="#9EB9AA" font-size="14">Considered interfaces and visual</text>
+      <text x="0" y="74" class="sans" fill="#9EB9AA" font-size="14">identities that balance clarity,</text>
+      <text x="0" y="96" class="sans" fill="#9EB9AA" font-size="14">usability, and character.</text>
+      <text x="0" y="130" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+        Figma <tspan fill="#336251">&#160;&#183;&#160;</tspan> Photoshop <tspan fill="#336251">&#160;&#183;&#160;</tspan> Illustrator <tspan fill="#336251">&#160;&#183;&#160;</tspan> UI &amp; UX
+      </text>
+      <!-- Animated Precision Design Geometry -->
+      <g transform="translate(446, 62)">
+        <circle class="design-cw" cx="0" cy="0" r="40" fill="none" stroke="#34D399" stroke-opacity="0.3" stroke-width="1.2" stroke-dasharray="20 16 8 16" stroke-linecap="round"/>
+        <circle class="design-ccw" cx="0" cy="0" r="27" fill="none" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 12"/>
+        <g class="diamond-pulse">
+          <polygon points="0,-18 18,0 0,18 -18,0" fill="#10B981" fill-opacity="0.16" stroke="#A7F3D0" stroke-width="1.3" stroke-linejoin="round"/>
+          <circle cx="0" cy="-18" r="2" fill="#ECFDF5"/>
+          <circle cx="18" cy="0" r="2" fill="#ECFDF5"/>
+          <circle cx="0" cy="18" r="2" fill="#ECFDF5"/>
+          <circle cx="-18" cy="0" r="2" fill="#ECFDF5"/>
+        </g>
+        <circle cx="0" cy="0" r="3" fill="#6EE7B7" filter="url(#glow)"/>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- ZONE 4: TOOLS OF THE TRADE (y = 852 .. 1212, Open 2-Column Matrix)  -->
+    <!-- =================================================================== -->
+    <line x1="64" y1="852" x2="1136" y2="852" stroke="url(#rule-grad)" stroke-width="1"/>
+
+    <text x="64" y="894" class="sans" fill="#6EE7B7" font-size="12" font-weight="600" letter-spacing="2.2">TOOLS OF THE TRADE</text>
+
+    <line x1="598" y1="918" x2="598" y2="1182" stroke="#173A2E" stroke-width="1"/>
+
+    <!-- Left Column: Backend / Frontend / Mobile / Databases -->
+    <g transform="translate(64, 932)" class="sans">
+      <!-- Backend -->
+      <text x="0" y="0" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Backend</text>
+      <g transform="translate(0, 12)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="52" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="26" y="17" fill="#E6F4EC" text-anchor="middle">PHP</text>
+        <rect x="60" y="0" width="72" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="96" y="17" fill="#E6F4EC" text-anchor="middle">Laravel</text>
+        <rect x="140" y="0" width="76" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="178" y="17" fill="#E6F4EC" text-anchor="middle">Node.js</text>
+        <rect x="224" y="0" width="84" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="266" y="17" fill="#E6F4EC" text-anchor="middle">REST API</text>
+      </g>
+
+      <!-- Frontend (clean spacious pills) -->
+      <text x="0" y="68" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Frontend</text>
+      <g transform="translate(0, 80)" font-size="11.5" font-weight="500">
+        <rect x="0" y="0" width="56" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="28" y="17" fill="#E6F4EC" text-anchor="middle">React</text>
+        <rect x="63" y="0" width="66" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="96" y="17" fill="#E6F4EC" text-anchor="middle">Next.js</text>
+        <rect x="136" y="0" width="84" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="178" y="17" fill="#E6F4EC" text-anchor="middle">JavaScript</text>
+        <rect x="227" y="0" width="102" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="278" y="17" fill="#E6F4EC" text-anchor="middle">Tailwind CSS</text>
+        <rect x="336" y="0" width="82" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="377" y="17" fill="#E6F4EC" text-anchor="middle">Bootstrap</text>
+        <rect x="425" y="0" width="54" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="452" y="17" fill="#E6F4EC" text-anchor="middle">HTML</text>
+        <rect x="486" y="0" width="46" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="509" y="17" fill="#E6F4EC" text-anchor="middle">CSS</text>
+      </g>
+
+      <!-- Mobile -->
+      <text x="0" y="136" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Mobile</text>
+      <g transform="translate(0, 148)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="70" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="35" y="17" fill="#E6F4EC" text-anchor="middle">Flutter</text>
+        <rect x="78" y="0" width="56" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="106" y="17" fill="#E6F4EC" text-anchor="middle">Dart</text>
+      </g>
+
+      <!-- Databases -->
+      <text x="0" y="204" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Databases</text>
+      <g transform="translate(0, 216)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="98" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="49" y="17" fill="#E6F4EC" text-anchor="middle">PostgreSQL</text>
+        <rect x="106" y="0" width="72" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="142" y="17" fill="#E6F4EC" text-anchor="middle">MySQL</text>
+      </g>
+    </g>
+
+    <!-- Right Column: Data / Design / Development / AI -->
+    <g transform="translate(632, 932)" class="sans">
+      <!-- Data & reporting -->
+      <text x="0" y="0" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Data &amp; reporting</text>
+      <g transform="translate(0, 12)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="58" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="29" y="17" fill="#E6F4EC" text-anchor="middle">Excel</text>
+        <rect x="66" y="0" width="96" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="114" y="17" fill="#E6F4EC" text-anchor="middle">Power Pivot</text>
+        <rect x="170" y="0" width="80" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="210" y="17" fill="#E6F4EC" text-anchor="middle">Power BI</text>
+        <rect x="258" y="0" width="68" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="292" y="17" fill="#E6F4EC" text-anchor="middle">Python</text>
+        <rect x="334" y="0" width="108" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="388" y="17" fill="#E6F4EC" text-anchor="middle">Macros / VBA</text>
+      </g>
+
+      <!-- Design -->
+      <text x="0" y="68" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Design</text>
+      <g transform="translate(0, 80)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="64" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="32" y="17" fill="#E6F4EC" text-anchor="middle">Figma</text>
+        <rect x="72" y="0" width="134" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="139" y="17" fill="#E6F4EC" text-anchor="middle">Adobe Photoshop</text>
+        <rect x="214" y="0" width="132" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="280" y="17" fill="#E6F4EC" text-anchor="middle">Adobe Illustrator</text>
+      </g>
+
+      <!-- Development -->
+      <text x="0" y="136" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">Development</text>
+      <g transform="translate(0, 148)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="44" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="22" y="17" fill="#E6F4EC" text-anchor="middle">Git</text>
+        <rect x="52" y="0" width="68" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="86" y="17" fill="#E6F4EC" text-anchor="middle">GitHub</text>
+        <rect x="128" y="0" width="76" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="166" y="17" fill="#E6F4EC" text-anchor="middle">VS Code</text>
+        <rect x="212" y="0" width="78" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="251" y="17" fill="#E6F4EC" text-anchor="middle">Postman</text>
+        <rect x="298" y="0" width="76" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="336" y="17" fill="#E6F4EC" text-anchor="middle">Laragon</text>
+      </g>
+
+      <!-- AI assistance -->
+      <text x="0" y="204" fill="#9BB5A8" font-size="11.5" font-weight="600" letter-spacing="0.6">AI assistance</text>
+      <g transform="translate(0, 216)" font-size="12" font-weight="500">
+        <rect x="0" y="0" width="116" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="58" y="17" fill="#E6F4EC" text-anchor="middle">OpenAI Codex</text>
+        <rect x="124" y="0" width="72" height="26" rx="7" fill="#0D261E" stroke="#215241"/>
+        <text x="160" y="17" fill="#E6F4EC" text-anchor="middle">Claude</text>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- ZONE 5: WORKING PRINCIPLES (y = 1212 .. 1440)                       -->
+    <!-- =================================================================== -->
+    <line x1="64" y1="1212" x2="1136" y2="1212" stroke="url(#rule-grad)" stroke-width="1"/>
+
+    <text x="64" y="1254" class="sans" fill="#6EE7B7" font-size="12" font-weight="600" letter-spacing="2.2">WORKING PRINCIPLES</text>
+
+    <line x1="406" y1="1276" x2="406" y2="1366" stroke="#173A2E" stroke-width="1"/>
+    <line x1="784" y1="1276" x2="784" y2="1366" stroke="#173A2E" stroke-width="1"/>
+
+    <g transform="translate(64, 1296)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="17.5" font-weight="600" letter-spacing="-0.2">Understand the problem.</text>
+      <text x="0" y="30" class="sans" fill="#9EB9AA" font-size="13.8">Start with the context, the people,</text>
+      <text x="0" y="51" class="sans" fill="#9EB9AA" font-size="13.8">and the outcome that matters.</text>
+    </g>
+
+    <g transform="translate(438, 1296)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="17.5" font-weight="600" letter-spacing="-0.2">Build with care.</text>
+      <text x="0" y="30" class="sans" fill="#9EB9AA" font-size="13.8">Translate clear thinking into accessible</text>
+      <text x="0" y="51" class="sans" fill="#9EB9AA" font-size="13.8">design, maintainable code, and reliable</text>
+      <text x="0" y="72" class="sans" fill="#9EB9AA" font-size="13.8">experiences.</text>
+    </g>
+
+    <g transform="translate(816, 1296)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="17.5" font-weight="600" letter-spacing="-0.2">Refine with evidence.</text>
+      <text x="0" y="30" class="sans" fill="#9EB9AA" font-size="13.8">Learn from real use, measure the impact,</text>
+      <text x="0" y="51" class="sans" fill="#9EB9AA" font-size="13.8">and improve the details over time.</text>
+    </g>
+
+    <!-- Continuous Flowing Kinetic Emerald Line Across Bottom -->
+    <g>
+      <path d="M 64 1404 L 1136 1404" stroke="url(#flow-line)" stroke-width="1.2"/>
+      <circle class="p-node-1" cx="64" cy="1404" r="3.4" fill="#A7F3D0"/>
+      <circle class="p-node-2" cx="438" cy="1404" r="3.4" fill="#2B6550"/>
+      <circle class="p-node-3" cx="816" cy="1404" r="3.4" fill="#2B6550"/>
+      <circle r="3" fill="#ECFDF5" filter="url(#glow)">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 64 1404 L 1136 1404"/>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="1438" rx="18" fill="none" stroke="url(#canvas-border)" stroke-width="1"/>
+</svg>

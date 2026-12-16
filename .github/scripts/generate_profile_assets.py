@@ -24,22 +24,26 @@ class ContributionDay:
 
 THEMES = {
     "dark": {
-        "background": "#142D26",
-        "border": "#365348",
-        "text": "#F4F3E9",
-        "muted": "#AFBFB3",
-        "accent": "#A9C99A",
-        "secondary": "#78AA94",
-        "levels": ["#203C31", "#365C46", "#527E5B", "#7AA276", "#A9C99A"],
+        "background": "#07130F",
+        "background_end": "#102A21",
+        "border": "#1F4D3D",
+        "text": "#F4F8F6",
+        "muted": "#88A899",
+        "accent": "#34D399",
+        "secondary": "#6EE7B7",
+        "divider": "#173A2E",
+        "levels": ["#0D241C", "#134031", "#1B6B50", "#26A175", "#34D399"],
     },
     "light": {
-        "background": "#F7F9F3",
-        "border": "#D6E1D3",
-        "text": "#203D30",
-        "muted": "#607568",
-        "accent": "#376B4B",
-        "secondary": "#61856C",
-        "levels": ["#E7EEE3", "#CFDFC5", "#A6C499", "#729A68", "#456F43"],
+        "background": "#F5FAF7",
+        "background_end": "#EAF5EE",
+        "border": "#CBE5D5",
+        "text": "#0B241B",
+        "muted": "#4F7263",
+        "accent": "#10B981",
+        "secondary": "#059669",
+        "divider": "#D4E8DC",
+        "levels": ["#E3F1E8", "#BBE5CB", "#7DD4A8", "#34B882", "#0E8A5C"],
     },
 }
 
@@ -206,10 +210,15 @@ def render_streak(total: int, days: list[ContributionDay], mode: str) -> str:
     lines = svg_header(width, height, "GitHub contributions and streaks for the last year")
     lines.extend(
         [
-            f'<rect x="0.5" y="0.5" width="899" height="204" rx="8" fill="{theme["background"]}" stroke="{theme["border"]}"/>',
-            f'<line x1="{third}" y1="28" x2="{third}" y2="177" stroke="{theme["secondary"]}"/>',
-            f'<line x1="{third * 2}" y1="28" x2="{third * 2}" y2="177" stroke="{theme["secondary"]}"/>',
-            f'<circle cx="450" cy="76" r="48" fill="none" stroke="{theme["accent"]}" stroke-width="7"/>',
+            '<defs><linearGradient id="streak-bg" x1="0%" y1="0%" x2="100%" y2="100%">'
+            f'<stop offset="0%" stop-color="{theme["background"]}"/>'
+            f'<stop offset="100%" stop-color="{theme["background_end"]}"/>'
+            '</linearGradient></defs>',
+            f'<rect x="0.5" y="0.5" width="899" height="204" rx="14" fill="url(#streak-bg)" stroke="{theme["border"]}"/>',
+            f'<line x1="{third}" y1="28" x2="{third}" y2="177" stroke="{theme["divider"]}"/>',
+            f'<line x1="{third * 2}" y1="28" x2="{third * 2}" y2="177" stroke="{theme["divider"]}"/>',
+            f'<circle cx="450" cy="76" r="48" fill="none" stroke="{theme["accent"]}" stroke-opacity="0.22" stroke-width="7"/>',
+            f'<circle cx="450" cy="76" r="48" fill="none" stroke="{theme["accent"]}" stroke-width="5"/>',
             f'<text x="150" y="91" text-anchor="middle" fill="{theme["text"]}" font-size="34" font-weight="700">{total:,}</text>',
             f'<text x="150" y="128" text-anchor="middle" fill="{theme["secondary"]}" font-size="16">Contributions in the Last Year</text>',
             f'<text x="150" y="160" text-anchor="middle" fill="{theme["muted"]}" font-size="13">{format_date(days[0].day, True)} – {format_date(days[-1].day, True)}</text>',
@@ -253,12 +262,17 @@ def render_activity(days: list[ContributionDay], mode: str) -> str:
     lines = svg_header(width, height, "GitHub contribution activity for the last 30 days")
     lines.extend(
         [
-            '<defs><linearGradient id="activity-fill" x1="0" y1="0" x2="0" y2="1">'
-            f'<stop offset="0" stop-color="{theme["accent"]}" stop-opacity="0.35"/>'
+            '<defs>'
+            '<linearGradient id="activity-bg" x1="0%" y1="0%" x2="100%" y2="100%">'
+            f'<stop offset="0%" stop-color="{theme["background"]}"/>'
+            f'<stop offset="100%" stop-color="{theme["background_end"]}"/>'
+            '</linearGradient>'
+            '<linearGradient id="activity-fill" x1="0" y1="0" x2="0" y2="1">'
+            f'<stop offset="0" stop-color="{theme["accent"]}" stop-opacity="0.34"/>'
             f'<stop offset="1" stop-color="{theme["accent"]}" stop-opacity="0.02"/>'
             '</linearGradient></defs>',
-            f'<rect width="{width}" height="{height}" rx="8" fill="{theme["background"]}"/>',
-            f'<rect x="0.5" y="0.5" width="899" height="224" rx="8" fill="none" stroke="{theme["border"]}"/>',
+            f'<rect width="{width}" height="{height}" rx="14" fill="url(#activity-bg)"/>',
+            f'<rect x="0.5" y="0.5" width="899" height="224" rx="14" fill="none" stroke="{theme["border"]}"/>',
             f'<text x="24" y="31" fill="{theme["text"]}" font-size="16" font-weight="600">Contribution Activity · Last 30 Days</text>',
             f'<text x="876" y="31" text-anchor="end" fill="{theme["muted"]}" font-size="13">{total:,} contributions</text>',
         ]

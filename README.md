@@ -30,26 +30,17 @@
 
 ## Tools of the trade
 
-| Discipline | Technologies & tools |
-| :--- | :--- |
-| Backend | PHP &middot; Laravel &middot; Node.js &middot; REST API |
-| Frontend | React &middot; Next.js &middot; JavaScript &middot; Tailwind CSS &middot; Bootstrap &middot; HTML &middot; CSS |
-| Mobile | Flutter &middot; Dart |
-| Databases | PostgreSQL &middot; MySQL |
-| Data & reporting | Excel &middot; Power Pivot &middot; Power BI &middot; Python &middot; Macros / VBA |
-| Design | Figma &middot; Adobe Photoshop &middot; Adobe Illustrator |
-| Development | Git &middot; GitHub &middot; VS Code &middot; Postman &middot; Laragon |
-| AI assistance | OpenAI Codex &middot; Claude |
+<p align="center">
+  <img src="assets/profile-tools.svg" width="100%" alt="Tools of the trade across Backend, Frontend, Mobile, Databases, Data &amp; reporting, Design, Development, and AI assistance" />
+</p>
 
 <br />
 
 ## Working principles
 
-**Understand the problem.** Start with the context, the people, and the outcome that matters.
-
-**Build with care.** Translate clear thinking into accessible design, maintainable code, and reliable experiences.
-
-**Refine with evidence.** Learn from real use, measure the impact, and improve the details over time..
+<p align="center">
+  <img src="assets/profile-principles.svg" width="100%" alt="Working principles: Understand the problem, Build with care, and Refine with evidence" />
+</p>
 
 <br />
 

@@ -14,33 +14,99 @@
 
 ## About
 
-<p align="center">
-  <img src="assets/profile-about.svg" width="100%" alt="I'm Iqbal, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs." />
-</p>
+I'm **Iqbal**, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs.
+
+My work spans web and mobile applications, operational systems, and data analytics — from simplifying everyday workflows to turning business data into clear, actionable insights.
 
 <br />
 
 ## Areas of practice
 
-<p align="center">
-  <img src="assets/profile-practice.svg" width="100%" alt="Areas of practice: 01 Web & Business Systems, 02 Mobile Applications, 03 Data & Analytics, 04 Interface & Visual Design" />
-</p>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Web &amp; Business Systems</h3>
+<p>Web applications and backend services for everyday operations, including ERP, SFA, budgeting, approval workflows, and automation.</p>
+<details>
+<summary>Explore stack &amp; repositories</summary>
+<br />
+<p><code>Laravel</code> &nbsp; <code>PHP</code> &nbsp; <code>JavaScript</code> &nbsp; <code>REST API</code></p>
+<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=php">View web repositories &rarr;</a></p>
+</details>
+</td>
+<td width="50%" valign="top">
+<h3>Mobile Applications</h3>
+<p>Cross-platform applications with clear interfaces and reliable connections to business systems.</p>
+<details>
+<summary>Explore stack &amp; repositories</summary>
+<br />
+<p><code>Flutter</code> &nbsp; <code>Dart</code> &nbsp; <code>Mobile UI</code></p>
+<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=dart">View mobile repositories &rarr;</a></p>
+</details>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Data &amp; Analytics</h3>
+<p>Dashboards, reporting, and automation that make complex business data easier to understand and use.</p>
+<details>
+<summary>Explore stack &amp; repositories</summary>
+<br />
+<p><code>Excel</code> &nbsp; <code>Power BI</code> &nbsp; <code>Power Pivot</code> &nbsp; <code>Python</code> &nbsp; <code>VBA</code></p>
+<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=python">View data repositories &rarr;</a></p>
+</details>
+</td>
+<td width="50%" valign="top">
+<h3>Interface &amp; Visual Design</h3>
+<p>Considered interfaces and visual identities that balance clarity, usability, and character.</p>
+<details>
+<summary>Explore tools</summary>
+<br />
+<p><code>Figma</code> &nbsp; <code>Photoshop</code> &nbsp; <code>Illustrator</code> &nbsp; <code>UI &amp; UX</code></p>
+</details>
+</td>
+</tr>
+</table>
 
 <br />
 
 ## Tools of the trade
 
-<p align="center">
-  <img src="assets/profile-tools.svg" width="100%" alt="Tools of the trade across Backend, Frontend, Mobile, Databases, Data &amp; reporting, Design, Development, and AI assistance" />
-</p>
+<details open>
+<summary><strong>Web, Mobile &amp; Databases</strong></summary>
+<br />
+
+| Discipline | Technologies &amp; tools |
+| :--- | :--- |
+| Backend | `PHP` `Laravel` `Node.js` `REST API` |
+| Frontend | `React` `Next.js` `JavaScript` `Tailwind CSS` `Bootstrap` `HTML` `CSS` |
+| Mobile | `Flutter` `Dart` |
+| Databases | `PostgreSQL` `MySQL` |
+
+</details>
+
+<details>
+<summary><strong>Data, Design &amp; Workflow</strong></summary>
+<br />
+
+| Discipline | Technologies &amp; tools |
+| :--- | :--- |
+| Data &amp; reporting | `Excel` `Power Pivot` `Power BI` `Python` `Macros / VBA` |
+| Design | `Figma` `Adobe Photoshop` `Adobe Illustrator` |
+| Development | `Git` `GitHub` `VS Code` `Postman` `Laragon` |
+| AI assistance | `OpenAI Codex` `Claude` |
+
+</details>
 
 <br />
 
 ## Working principles
 
-<p align="center">
-  <img src="assets/profile-principles.svg" width="100%" alt="Working principles: Understand the problem, Build with care, and Refine with evidence" />
-</p>
+**Understand the problem.** Start with the context, the people, and the outcome that matters.
+
+**Build with care.** Translate clear thinking into accessible design, maintainable code, and reliable experiences.
+
+**Refine with evidence.** Learn from real use, measure the impact, and improve the details over time.
 
 <br />
 

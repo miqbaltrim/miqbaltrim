@@ -1,109 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
-  <title id="title">Muhammad Iqbal Tri Mulyono — Full Stack Developer, Mobile Developer &amp; Data Analyst</title>
-  <desc id="desc">Futuristic emerald green animated profile banner with synchronized kinetic orbital system and discipline state indicators.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Iqbal Tri Mulyono</title>
+  <desc id="desc">Full Stack Developer, Mobile Developer, and Data Analyst. Minimalist futuristic emerald profile banner.</desc>
 
   <defs>
-    <!-- Deep obsidian-emerald base canvas -->
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#06110D"/>
-      <stop offset="52%" stop-color="#0B1E18"/>
-      <stop offset="100%" stop-color="#112B22"/>
+    <!-- Deep obsidian-emerald surface -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06120E"/>
+      <stop offset="55%" stop-color="#0A1D17"/>
+      <stop offset="100%" stop-color="#0F2920"/>
     </linearGradient>
 
-    <!-- Crisp architectural border gradient -->
-    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
-      <stop offset="38%" stop-color="#1F4D3E" stop-opacity="0.55"/>
-      <stop offset="72%" stop-color="#183D31" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.5"/>
+    <!-- Subtle hairline border -->
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1B4335" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.32"/>
     </linearGradient>
 
-    <!-- Restrained ambient emerald glow behind kinetic sculpture -->
-    <radialGradient id="sculpture-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
-      <stop offset="48%" stop-color="#059669" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#06110D" stop-opacity="0"/>
+    <!-- Soft ambient emerald aurora -->
+    <radialGradient id="aurora" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#06120E" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Subtle top-left depth glow -->
-    <radialGradient id="left-glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#06110D" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- Typography gradient for surname -->
-    <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D1FAE5"/>
-      <stop offset="55%" stop-color="#6EE7B7"/>
-      <stop offset="100%" stop-color="#34D399"/>
-    </linearGradient>
-
-    <!-- Orbital ring stroke gradients -->
-    <linearGradient id="orbit-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#10B981" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.5"/>
-    </linearGradient>
-
-    <linearGradient id="orbit-grad-2" x1="100%" y1="0%" x2="0%" y2="100%">
+    <!-- Graceful fading orbital strokes -->
+    <linearGradient id="arc-a" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#059669" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.4"/>
     </linearGradient>
 
-    <!-- Emerald prism facets -->
-    <linearGradient id="prism-top" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.55"/>
-    </linearGradient>
-    <linearGradient id="prism-left" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#064E3B" stop-opacity="0.85"/>
-    </linearGradient>
-    <linearGradient id="prism-right" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.4"/>
-      <stop offset="100%" stop-color="#065F46" stop-opacity="0.9"/>
+    <linearGradient id="arc-b" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.35"/>
     </linearGradient>
 
-    <!-- Top edge specular sheen -->
-    <linearGradient id="sheen-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Subtle top specular reflection -->
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#A7F3D0" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#A7F3D0" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Precision architectural grid pattern -->
-    <pattern id="tech-grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#34D399" stroke-width="0.6" stroke-opacity="0.12"/>
-      <circle cx="0" cy="0" r="0.9" fill="#6EE7B7" fill-opacity="0.22"/>
-    </pattern>
-
-    <!-- Mask so grid fades cleanly around the sculpture & edges -->
-    <radialGradient id="grid-fade-grad" cx="78%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
-    </radialGradient>
-    <mask id="grid-mask">
-      <rect width="1200" height="380" fill="url(#grid-fade-grad)"/>
-    </mask>
-
-    <!-- Card clip path -->
-    <clipPath id="card-clip">
-      <rect x="1" y="1" width="1198" height="378" rx="16"/>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="1198" height="338" rx="16"/>
     </clipPath>
 
-    <!-- Soft bloom filter for micro-nodes & active signals -->
-    <filter id="emerald-glow" x="-60%" y="-60%" width="220%" height="220%">
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
       <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="core-glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="6" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -115,159 +61,40 @@
     .sans {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif;
     }
-    .mono {
-      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+
+    .aurora-breathe {
+      transform-origin: 985px 170px;
+      animation: breathe 8s ease-in-out infinite;
+    }
+    .ring-rotate {
+      transform-origin: 985px 170px;
+      animation: slowSpin 48s linear infinite;
+    }
+    .core-breathe {
+      transform-origin: 985px 170px;
+      animation: corePulse 5.5s ease-in-out infinite;
+    }
+    .top-sheen {
+      animation: sheenMove 10s cubic-bezier(0.65, 0, 0.35, 1) infinite;
     }
 
-    /* Smooth Rive-like kinetic loops */
-    .spin-cw-slow {
-      transform-origin: 955px 190px;
-      animation: spinCW 38s linear infinite;
+    @keyframes breathe {
+      0%, 100% { opacity: 0.82; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
     }
-    .spin-ccw-mid {
-      transform-origin: 955px 190px;
-      animation: spinCCW 24s linear infinite;
-    }
-    .spin-cw-inner {
-      transform-origin: 955px 190px;
-      animation: spinCW 18s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-    }
-    .core-float {
-      animation: floatY 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
-    }
-    .core-pulse {
-      transform-origin: 0px 0px;
-      animation: pulseCore 3.8s ease-in-out infinite;
-    }
-    .ping-ring {
-      transform-origin: 88px 67px;
-      animation: ping 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-    }
-    .sheen-sweep {
-      animation: sweepX 7.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-    }
-    .scan-bar {
-      animation: scanRule 6.4s cubic-bezier(0.65, 0, 0.35, 1) infinite;
-    }
-    .data-stream {
-      stroke-dasharray: 5 9;
-      animation: dashFlow 2.6s linear infinite;
-    }
-    .data-stream-rev {
-      stroke-dasharray: 4 10;
-      animation: dashFlowRev 3.2s linear infinite;
-    }
-
-    /* Synchronized 9s 3-phase State Machine: Pill + Orbital Node */
-    .phase-1-box { animation: pillActive1 9s ease-in-out infinite; }
-    .phase-2-box { animation: pillActive2 9s ease-in-out infinite; }
-    .phase-3-box { animation: pillActive3 9s ease-in-out infinite; }
-
-    .phase-1-txt { animation: txtActive1 9s ease-in-out infinite; }
-    .phase-2-txt { animation: txtActive2 9s ease-in-out infinite; }
-    .phase-3-txt { animation: txtActive3 9s ease-in-out infinite; }
-
-    .phase-1-dot { animation: dotActive1 9s ease-in-out infinite; }
-    .phase-2-dot { animation: dotActive2 9s ease-in-out infinite; }
-    .phase-3-dot { animation: dotActive3 9s ease-in-out infinite; }
-
-    .node-ring-1 { animation: nodeActive1 9s ease-in-out infinite; }
-    .node-ring-2 { animation: nodeActive2 9s ease-in-out infinite; }
-    .node-ring-3 { animation: nodeActive3 9s ease-in-out infinite; }
-
-    @keyframes spinCW {
+    @keyframes slowSpin {
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes spinCCW {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
-    @keyframes floatY {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-7px); }
-    }
-    @keyframes pulseCore {
-      0%, 100% { opacity: 0.72; transform: scale(1); }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.12); }
     }
-    @keyframes ping {
-      0% { transform: scale(1); opacity: 0.75; }
-      70%, 100% { transform: scale(2.8); opacity: 0; }
-    }
-    @keyframes sweepX {
-      0% { transform: translateX(-260px); opacity: 0; }
-      15% { opacity: 1; }
-      75% { opacity: 1; }
-      100% { transform: translateX(1260px); opacity: 0; }
-    }
-    @keyframes scanRule {
-      0% { transform: translateX(0px); opacity: 0; }
-      12% { opacity: 0.95; }
-      88% { opacity: 0.95; }
-      100% { transform: translateX(520px); opacity: 0; }
-    }
-    @keyframes dashFlow {
-      from { stroke-dashoffset: 28; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes dashFlowRev {
-      from { stroke-dashoffset: 0; }
-      to { stroke-dashoffset: 28; }
-    }
-
-    /* Phase 1: 0% - 33% */
-    @keyframes pillActive1 {
-      0%, 4%, 29% { fill-opacity: 0.16; stroke: #34D399; stroke-opacity: 0.95; }
-      35%, 96%, 100% { fill-opacity: 0.03; stroke: #235141; stroke-opacity: 0.7; }
-    }
-    @keyframes txtActive1 {
-      0%, 4%, 29% { fill: #ECFDF5; }
-      35%, 96%, 100% { fill: #7FA393; }
-    }
-    @keyframes dotActive1 {
-      0%, 4%, 29% { fill: #34D399; opacity: 1; }
-      35%, 96%, 100% { fill: #2E6450; opacity: 0.55; }
-    }
-    @keyframes nodeActive1 {
-      0%, 4%, 29% { stroke: #6EE7B7; stroke-opacity: 1; stroke-width: 2; }
-      35%, 96%, 100% { stroke: #235342; stroke-opacity: 0.75; stroke-width: 1.2; }
-    }
-
-    /* Phase 2: 33% - 66% */
-    @keyframes pillActive2 {
-      0%, 31%, 68%, 100% { fill-opacity: 0.03; stroke: #235141; stroke-opacity: 0.7; }
-      36%, 62% { fill-opacity: 0.16; stroke: #34D399; stroke-opacity: 0.95; }
-    }
-    @keyframes txtActive2 {
-      0%, 31%, 68%, 100% { fill: #7FA393; }
-      36%, 62% { fill: #ECFDF5; }
-    }
-    @keyframes dotActive2 {
-      0%, 31%, 68%, 100% { fill: #2E6450; opacity: 0.55; }
-      36%, 62% { fill: #34D399; opacity: 1; }
-    }
-    @keyframes nodeActive2 {
-      0%, 31%, 68%, 100% { stroke: #235342; stroke-opacity: 0.75; stroke-width: 1.2; }
-      36%, 62% { stroke: #6EE7B7; stroke-opacity: 1; stroke-width: 2; }
-    }
-
-    /* Phase 3: 66% - 100% */
-    @keyframes pillActive3 {
-      0%, 64%, 100% { fill-opacity: 0.03; stroke: #235141; stroke-opacity: 0.7; }
-      69%, 95% { fill-opacity: 0.16; stroke: #34D399; stroke-opacity: 0.95; }
-    }
-    @keyframes txtActive3 {
-      0%, 64%, 100% { fill: #7FA393; }
-      69%, 95% { fill: #ECFDF5; }
-    }
-    @keyframes dotActive3 {
-      0%, 64%, 100% { fill: #2E6450; opacity: 0.55; }
-      69%, 95% { fill: #34D399; opacity: 1; }
-    }
-    @keyframes nodeActive3 {
-      0%, 64%, 100% { stroke: #235342; stroke-opacity: 0.75; stroke-width: 1.2; }
-      69%, 95% { stroke: #6EE7B7; stroke-opacity: 1; stroke-width: 2; }
+    @keyframes sheenMove {
+      0% { transform: translateX(-240px); opacity: 0; }
+      18% { opacity: 1; }
+      78% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -275,193 +102,59 @@
     }
   </style>
 
-  <!-- Clipped Banner Content -->
-  <g clip-path="url(#card-clip)">
-    <!-- Base obsidian-emerald background -->
-    <rect x="0" y="0" width="1200" height="380" fill="url(#bg-grad)"/>
+  <g clip-path="url(#clip)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="1200" height="340" fill="url(#bg)"/>
 
-    <!-- Architectural technical grid with radial fade -->
-    <rect x="0" y="0" width="1200" height="380" fill="url(#tech-grid)" mask="url(#grid-mask)"/>
+    <!-- Ambient emerald light field -->
+    <circle class="aurora-breathe" cx="985" cy="170" r="270" fill="url(#aurora)"/>
 
-    <!-- Ambient emerald lighting -->
-    <circle cx="955" cy="190" r="285" fill="url(#sculpture-glow)"/>
-    <circle cx="170" cy="70" r="240" fill="url(#left-glow)"/>
+    <!-- Subtle top edge reflection -->
+    <rect class="top-sheen" x="0" y="1" width="220" height="1.5" fill="url(#sheen)"/>
 
-    <!-- Subtle top-edge specular light sweep -->
-    <rect class="sheen-sweep" x="0" y="1" width="220" height="2" fill="url(#sheen-grad)"/>
+    <!-- Editorial Typography (Left) -->
+    <text x="76" y="146" class="sans" fill="#F4F8F6" font-size="42" font-weight="600" letter-spacing="-0.8">Muhammad Iqbal Tri Mulyono</text>
 
-    <!-- Precision corner brackets (evolved from original signature frame) -->
-    <g stroke="#34D399" stroke-opacity="0.48" stroke-width="1.25" fill="none">
-      <path d="M 28 46 V 28 H 46"/>
-      <path d="M 1154 28 H 1172 V 46"/>
-      <path d="M 28 334 V 352 H 46"/>
-      <path d="M 1154 352 H 1172 V 334"/>
-    </g>
-    <g fill="#6EE7B7" fill-opacity="0.65">
-      <rect x="26.5" y="26.5" width="3" height="3"/>
-      <rect x="1170.5" y="26.5" width="3" height="3"/>
-      <rect x="26.5" y="350.5" width="3" height="3"/>
-      <rect x="1170.5" y="350.5" width="3" height="3"/>
-    </g>
-
-    <!-- ========================================================= -->
-    <!-- LEFT EDITORIAL & STATE-MACHINE ZONE                       -->
-    <!-- ========================================================= -->
-
-    <!-- Eyebrow Identity Pill -->
-    <rect x="72" y="54" width="118" height="26" rx="13" fill="#0E271F" stroke="#285E4A" stroke-width="1"/>
-    <circle class="ping-ring" cx="88" cy="67" r="3" fill="none" stroke="#34D399" stroke-width="1.2"/>
-    <circle cx="88" cy="67" r="3" fill="#34D399" filter="url(#emerald-glow)"/>
-    <text x="102" y="71" class="mono" fill="#A7F3D0" font-size="11.5" font-weight="600" letter-spacing="2.2">MI // TM</text>
-
-    <!-- Subtle eyebrow separator & discipline telemetry -->
-    <line x1="204" y1="67" x2="240" y2="67" stroke="#265444" stroke-width="1"/>
-    <text x="252" y="71" class="mono" fill="#6F9685" font-size="10.5" letter-spacing="2.4">ENGINEERING · DESIGN · INSIGHT</text>
-
-    <!-- Hero Name (2-line high-contrast editorial typography) -->
-    <text x="72" y="144" class="sans" fill="#F2F7F4" font-size="46" font-weight="700" letter-spacing="-0.8">Muhammad Iqbal</text>
-    <text x="72" y="194" class="sans" fill="url(#name-grad)" font-size="46" font-weight="700" letter-spacing="-0.8">Tri Mulyono</text>
-
-    <!-- Synchronized 3-State Discipline Pills (Synced with Right Orbital Nodes) -->
-    <g>
-      <!-- Pill 1: Full Stack -->
-      <rect class="phase-1-box" x="72" y="220" width="124" height="30" rx="15" fill="#34D399" fill-opacity="0.03" stroke="#235141" stroke-width="1"/>
-      <circle class="phase-1-dot" cx="88" cy="235" r="2.8" fill="#34D399"/>
-      <text x="100" y="239" class="mono phase-1-txt" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7FA393">FULL STACK</text>
-
-      <!-- Pill 2: Mobile Dev -->
-      <rect class="phase-2-box" x="206" y="220" width="124" height="30" rx="15" fill="#34D399" fill-opacity="0.03" stroke="#235141" stroke-width="1"/>
-      <circle class="phase-2-dot" cx="222" cy="235" r="2.8" fill="#2E6450"/>
-      <text x="234" y="239" class="mono phase-2-txt" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7FA393">MOBILE DEV</text>
-
-      <!-- Pill 3: Data Analyst -->
-      <rect class="phase-3-box" x="340" y="220" width="140" height="30" rx="15" fill="#34D399" fill-opacity="0.03" stroke="#235141" stroke-width="1"/>
-      <circle class="phase-3-dot" cx="356" cy="235" r="2.8" fill="#2E6450"/>
-      <text x="368" y="239" class="mono phase-3-txt" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#7FA393">DATA ANALYST</text>
-    </g>
-
-    <!-- Tagline -->
-    <text x="72" y="294" class="sans" fill="#9BB8A8" font-size="16" font-weight="400" letter-spacing="0.2">
-      Crafting digital products with <tspan fill="#D1FAE5" font-weight="500">purpose</tspan> and <tspan fill="#D1FAE5" font-weight="500">precision</tspan>.
+    <text x="76" y="186" class="sans" fill="#6EE7B7" font-size="15" font-weight="500" letter-spacing="0.4">
+      Full Stack Developer <tspan fill="#3B6E5B">&#160;&#183;&#160;</tspan> Mobile Developer <tspan fill="#3B6E5B">&#160;&#183;&#160;</tspan> Data Analyst
     </text>
 
-    <!-- Minimalist Kinetic Telemetry Rule -->
+    <line x1="76" y1="214" x2="124" y2="214" stroke="#34D399" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+
+    <text x="76" y="246" class="sans" fill="#9BB5A8" font-size="15.5" font-weight="400" letter-spacing="0.15">
+      Crafting digital products with purpose and precision.
+    </text>
+
+    <!-- Minimalist Futuristic Orbital Sculpture (Right) -->
     <g>
-      <line x1="72" y1="332" x2="660" y2="332" stroke="#1B3E32" stroke-width="1"/>
-      <g stroke="#295B4A" stroke-width="1">
-        <line x1="72" y1="328" x2="72" y2="336"/>
-        <line x1="219" y1="329" x2="219" y2="335"/>
-        <line x1="366" y1="329" x2="366" y2="335"/>
-        <line x1="513" y1="329" x2="513" y2="335"/>
-        <line x1="660" y1="328" x2="660" y2="336"/>
+      <circle cx="985" cy="170" r="108" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="985" cy="170" r="74" fill="none" stroke="#34D399" stroke-opacity="0.2" stroke-width="1"/>
+      <circle class="ring-rotate" cx="985" cy="170" r="108" fill="none" stroke="#6EE7B7" stroke-opacity="0.32" stroke-width="1.2" stroke-dasharray="36 48 12 64" stroke-linecap="round"/>
+
+      <!-- Tilted Orbit 1 -->
+      <g transform="rotate(-24 985 170)">
+        <ellipse cx="985" cy="170" rx="112" ry="38" fill="none" stroke="url(#arc-a)" stroke-width="1.1"/>
+        <circle r="2.6" fill="#A7F3D0" filter="url(#glow)">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 873 170 A 112 38 0 1 0 1097 170 A 112 38 0 1 0 873 170"/>
+        </circle>
       </g>
-      <rect class="scan-bar" x="72" y="331" width="68" height="2" rx="1" fill="url(#sheen-grad)"/>
-    </g>
 
-    <!-- ========================================================= -->
-    <!-- RIGHT RIVE-STYLE KINETIC ORBITAL SCULPTURE (cx=955,cy=190)-->
-    <!-- ========================================================= -->
-
-    <!-- Outer static reference orbit -->
-    <circle cx="955" cy="190" r="134" fill="none" stroke="#1E4638" stroke-width="1"/>
-    <circle cx="955" cy="190" r="102" fill="none" stroke="#183A2E" stroke-width="0.8" stroke-dasharray="2 6"/>
-
-    <!-- Rotating Outer Precision Compass Arcs -->
-    <g class="spin-cw-slow">
-      <circle cx="955" cy="190" r="134" fill="none" stroke="#34D399" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="44 26 10 22 68 30" stroke-linecap="round"/>
-      <!-- Precision cardinal ticks -->
-      <g stroke="#6EE7B7" stroke-opacity="0.5" stroke-width="1.2">
-        <line x1="955" y1="49" x2="955" y2="56"/>
-        <line x1="955" y1="324" x2="955" y2="331"/>
-        <line x1="814" y1="190" x2="821" y2="190"/>
-        <line x1="1089" y1="190" x2="1096" y2="190"/>
+      <!-- Tilted Orbit 2 -->
+      <g transform="rotate(24 985 170)">
+        <ellipse cx="985" cy="170" rx="112" ry="38" fill="none" stroke="url(#arc-b)" stroke-width="1.1"/>
+        <circle r="2.3" fill="#34D399" filter="url(#glow)">
+          <animateMotion dur="13s" repeatCount="indefinite" path="M 1097 170 A 112 38 0 1 1 873 170 A 112 38 0 1 1 1097 170"/>
+        </circle>
       </g>
-    </g>
 
-    <!-- Counter-Rotating Inner Technical Ring -->
-    <g class="spin-ccw-mid">
-      <circle cx="955" cy="190" r="74" fill="none" stroke="#6EE7B7" stroke-opacity="0.42" stroke-width="1.3" stroke-dasharray="26 14 6 14 38 18" stroke-linecap="round"/>
-      <circle cx="955" cy="116" r="2.2" fill="#A7F3D0"/>
-      <circle cx="955" cy="264" r="2.2" fill="#34D399"/>
-    </g>
-
-    <!-- Innermost Precision Accent Arc -->
-    <g class="spin-cw-inner">
-      <circle cx="955" cy="190" r="52" fill="none" stroke="#34D399" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="18 22 8 18"/>
-    </g>
-
-    <!-- 3D Gyroscopic Elliptical Orbit 1 (+28 deg) + Live Signal Packet -->
-    <g transform="rotate(28 955 190)">
-      <ellipse cx="955" cy="190" rx="122" ry="44" fill="none" stroke="url(#orbit-grad-1)" stroke-width="1.2"/>
-      <circle r="3" fill="#A7F3D0" filter="url(#emerald-glow)">
-        <animateMotion dur="6.8s" repeatCount="indefinite" path="M 833 190 A 122 44 0 1 0 1077 190 A 122 44 0 1 0 833 190"/>
-      </circle>
-    </g>
-
-    <!-- 3D Gyroscopic Elliptical Orbit 2 (-28 deg) + Live Signal Packet -->
-    <g transform="rotate(-28 955 190)">
-      <ellipse cx="955" cy="190" rx="122" ry="44" fill="none" stroke="url(#orbit-grad-2)" stroke-width="1.2"/>
-      <circle r="2.8" fill="#34D399" filter="url(#emerald-glow)">
-        <animateMotion dur="8.4s" repeatCount="indefinite" path="M 1077 190 A 122 44 0 1 1 833 190 A 122 44 0 1 1 1077 190"/>
-      </circle>
-    </g>
-
-    <!-- Live Vector Data Connections from Core to 3 Discipline Nodes -->
-    <g fill="none" stroke-width="1.1">
-      <!-- Core -> Node 1 (Web: 1058, 104) -->
-      <line x1="955" y1="190" x2="1058" y2="104" stroke="#34D399" stroke-opacity="0.28" class="data-stream"/>
-      <!-- Core -> Node 2 (Mobile: 1032, 300) -->
-      <line x1="955" y1="190" x2="1032" y2="300" stroke="#34D399" stroke-opacity="0.28" class="data-stream-rev"/>
-      <!-- Core -> Node 3 (Data: 821, 178) -->
-      <line x1="955" y1="190" x2="821" y2="178" stroke="#34D399" stroke-opacity="0.28" class="data-stream"/>
-    </g>
-
-    <!-- Central Floating Faceted Emerald Kernel -->
-    <g transform="translate(955, 190)">
-      <g class="core-float">
-        <!-- Soft core aura -->
-        <circle class="core-pulse" cx="0" cy="0" r="24" fill="#10B981" fill-opacity="0.16" filter="url(#core-glow)"/>
-        <!-- Isometric Hexagonal Emerald Prism -->
-        <polygon points="0,-30 26,-15 0,0 -26,-15" fill="url(#prism-top)" stroke="#A7F3D0" stroke-width="0.9" stroke-linejoin="round"/>
-        <polygon points="-26,-15 0,0 0,30 -26,15" fill="url(#prism-left)" stroke="#34D399" stroke-width="0.9" stroke-linejoin="round"/>
-        <polygon points="26,-15 0,0 0,30 26,15" fill="url(#prism-right)" stroke="#6EE7B7" stroke-width="0.9" stroke-linejoin="round"/>
-        <!-- Inner specular diamond core -->
-        <polygon points="0,-10 9,0 0,10 -9,0" fill="#ECFDF5" fill-opacity="0.88" filter="url(#emerald-glow)"/>
-      </g>
-    </g>
-
-    <!-- Synchronized Orbital Discipline Nodes -->
-    <!-- Node 1: Full Stack (Top-Right: 1058, 104) -->
-    <g transform="translate(1058, 104)">
-      <circle cx="0" cy="0" r="18" fill="#081913" class="node-ring-1" stroke="#235342" stroke-width="1.2"/>
-      <!-- Minimalist Code Brackets </> -->
-      <g fill="none" stroke="#A7F3D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="-5,-4 -9,0 -5,4"/>
-        <polyline points="5,-4 9,0 5,4"/>
-        <line x1="1.8" y1="-5" x2="-1.8" y2="5" stroke="#34D399"/>
-      </g>
-    </g>
-
-    <!-- Node 2: Mobile Dev (Bottom-Right: 1032, 300) -->
-    <g transform="translate(1032, 300)">
-      <circle cx="0" cy="0" r="18" fill="#081913" class="node-ring-2" stroke="#235342" stroke-width="1.2"/>
-      <!-- Minimalist Mobile Frame -->
-      <rect x="-5.5" y="-8.5" width="11" height="17" rx="2.2" fill="none" stroke="#A7F3D0" stroke-width="1.4"/>
-      <line x1="-2" y1="5.5" x2="2" y2="5.5" stroke="#34D399" stroke-width="1.4" stroke-linecap="round"/>
-    </g>
-
-    <!-- Node 3: Data Analyst (Left-Mid: 821, 178) -->
-    <g transform="translate(821, 178)">
-      <circle cx="0" cy="0" r="18" fill="#081913" class="node-ring-3" stroke="#235342" stroke-width="1.2"/>
-      <!-- Minimalist Telemetry Bars -->
-      <g stroke-linecap="round" stroke-width="2">
-        <line x1="-5" y1="5" x2="-5" y2="0" stroke="#34D399"/>
-        <line x1="0" y1="5" x2="0" y2="-5.5" stroke="#A7F3D0"/>
-        <line x1="5" y1="5" x2="5" y2="-2.5" stroke="#6EE7B7"/>
+      <!-- Sculptural Core -->
+      <g class="core-breathe">
+        <circle cx="985" cy="170" r="14" fill="#10B981" fill-opacity="0.16" filter="url(#glow)"/>
+        <polygon points="985,161 994,170 985,179 976,170" fill="#A7F3D0" fill-opacity="0.9"/>
       </g>
     </g>
   </g>
 
-  <!-- Crisp outer architectural border -->
-  <rect x="1" y="1" width="1198" height="378" rx="16" fill="none" stroke="url(#border-grad)" stroke-width="1"/>
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="338" rx="16" fill="none" stroke="url(#border)" stroke-width="1"/>
 </svg>

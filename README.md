@@ -3,13 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://miqbaltrim.github.io/miqbaltrim/">Interactive profile</a>
-  &nbsp; &middot; &nbsp;
-  <a href="https://github.com/miqbaltrim?tab=repositories">Explore repositories</a>
-  &nbsp; &middot; &nbsp;
-  <a href="https://www.linkedin.com/in/muhammadiqbal-3m">LinkedIn</a>
-  &nbsp; &middot; &nbsp;
-  <a href="https://www.instagram.com/ibaal.te/">Instagram</a>
+  <a href="https://www.linkedin.com/in/muhammadiqbal-3m"><img src="assets/link-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/ibaal.te/"><img src="assets/link-instagram.svg" height="44" alt="Instagram" /></a>
+  &nbsp;&nbsp;
+  <a href="https://iqlab.id/id"><img src="assets/link-iqlab.svg" height="44" alt="Iqlab.id" /></a>
 </p>
 
 <br />

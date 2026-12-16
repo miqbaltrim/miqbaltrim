@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-showcase.svg" width="100%" alt="Muhammad Iqbal Tri Mulyono · Full Stack Developer, Mobile Developer &amp; Data Analyst" />
+  <img src="assets/profile-header.svg" width="100%" alt="Muhammad Iqbal Tri Mulyono · Full Stack Developer, Mobile Developer &amp; Data Analyst" />
 </p>
 
 <p align="center">
@@ -8,6 +8,34 @@
   <a href="https://www.instagram.com/ibaal.te/"><img src="assets/link-instagram.svg" height="44" alt="Instagram" /></a>
   &nbsp;&nbsp;
   <a href="https://iqlab.id/id"><img src="assets/link-iqlab.svg" height="44" alt="Iqlab.id" /></a>
+</p>
+
+### Areas of practice
+
+<p align="center">
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=php"><img src="assets/card-web.svg" width="49%" alt="Web &amp; Business Systems — Laravel, PHP, JavaScript, REST API" /></a>
+  &nbsp;
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=dart"><img src="assets/card-mobile.svg" width="49%" alt="Mobile Applications — Flutter, Dart, Mobile UI" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=python"><img src="assets/card-data.svg" width="49%" alt="Data &amp; Analytics — Excel, Power BI, Power Pivot, Python, VBA" /></a>
+  &nbsp;
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#practice"><img src="assets/card-design.svg" width="49%" alt="Interface &amp; Visual Design — Figma, Photoshop, Illustrator, UI &amp; UX" /></a>
+</p>
+
+### Tools of the trade
+
+<p align="center">
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-engineering.svg" width="49%" alt="Web, Mobile &amp; Databases: PHP, Laravel, Node.js, REST API, React, Next.js, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS, Flutter, Dart, PostgreSQL, MySQL" /></a>
+  &nbsp;
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-workflow.svg" width="49%" alt="Data, Design &amp; Workflow: Excel, Power Pivot, Power BI, Python, Macros / VBA, Figma, Adobe Photoshop, Adobe Illustrator, Git, GitHub, VS Code, Postman, Laragon, OpenAI Codex, Claude" /></a>
+</p>
+
+### Working principles
+
+<p align="center">
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#principles"><img src="assets/principles-card.svg" width="100%" alt="Working principles: Understand the problem. Build with care. Refine with evidence." /></a>
 </p>
 
 ### GitHub activity

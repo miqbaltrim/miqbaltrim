@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-labelledby="title desc">
+  <title id="title">Mobile Applications</title>
+  <desc id="desc">Cross-platform applications with clear interfaces and reliable connections to business systems.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07130F"/>
+      <stop offset="60%" stop-color="#0B1F18"/>
+      <stop offset="100%" stop-color="#112B22"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1C4638" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07130F" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="578" height="230" rx="16"/>
+    </clipPath>
+    <filter id="bloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+    .phone-float { animation: phoneHover 6s ease-in-out infinite; }
+    .ui-card-1 { animation: cardSlide 4.6s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+    .ui-card-2 { animation: cardSlide 4.6s cubic-bezier(0.65, 0, 0.35, 1) 0.5s infinite; }
+    @keyframes phoneHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes cardSlide {
+      0%, 100% { transform: translateX(0px); opacity: 0.72; }
+      50% { transform: translateX(4px); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="580" height="232" fill="url(#bg)"/>
+    <rect width="580" height="232" fill="url(#glow)"/>
+
+    <!-- Kinetic Floating Mobile Interface Sculpture (Right) -->
+    <g transform="translate(480, 82)">
+      <g class="phone-float">
+        <!-- Soft halo -->
+        <circle cx="0" cy="0" r="48" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="1"/>
+        <!-- Sleek device glass frame -->
+        <rect x="-24" y="-42" width="48" height="84" rx="10" fill="#091E17" stroke="#6EE7B7" stroke-opacity="0.65" stroke-width="1.3"/>
+        <line x1="-7" y1="-34" x2="7" y2="-34" stroke="#2C6B54" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- Animated floating UI elements inside -->
+        <rect class="ui-card-1" x="-16" y="-22" width="32" height="16" rx="4" fill="#10B981" fill-opacity="0.24" stroke="#6EE7B7" stroke-width="0.9"/>
+        <rect class="ui-card-2" x="-16" y="0" width="26" height="12" rx="3.5" fill="#34D399" fill-opacity="0.16" stroke="#34D399" stroke-width="0.8"/>
+        <rect x="-16" y="18" width="32" height="8" rx="3" fill="#163E30"/>
+        <line x1="-8" y1="35" x2="8" y2="35" stroke="#6EE7B7" stroke-opacity="0.6" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- Signal pearl orbiting the frame -->
+        <circle r="2.5" fill="#A7F3D0" filter="url(#bloom)">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M -48 0 A 48 48 0 1 0 48 0 A 48 48 0 1 0 -48 0"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- Copy -->
+    <text x="32" y="54" class="sans" fill="#F4F8F6" font-size="21" font-weight="600" letter-spacing="-0.3">Mobile Applications</text>
+
+    <text x="32" y="92" class="sans" fill="#9EB9AA" font-size="14">Cross-platform applications with clear</text>
+    <text x="32" y="114" class="sans" fill="#9EB9AA" font-size="14">interfaces and reliable connections to</text>
+    <text x="32" y="136" class="sans" fill="#9EB9AA" font-size="14">core business systems.</text>
+
+    <line x1="32" y1="166" x2="548" y2="166" stroke="#183A2E" stroke-width="1"/>
+
+    <text x="32" y="198" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+      Flutter <tspan fill="#336251">&#160;&#183;&#160;</tspan> Dart <tspan fill="#336251">&#160;&#183;&#160;</tspan> Mobile UI
+    </text>
+    <text x="548" y="198" class="sans" fill="#A7F3D0" font-size="13" font-weight="500" text-anchor="end">Explore &#8599;</text>
+  </g>
+
+  <rect x="1" y="1" width="578" height="230" rx="16" fill="none" stroke="url(#border)" stroke-width="1"/>
+</svg>

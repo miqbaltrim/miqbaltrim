@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Iqbal Tri Mulyono</title>
+  <desc id="desc">Full Stack Developer, Mobile Developer, and Data Analyst. Unified obsidian-emerald profile header and overview.</desc>
+
+  <defs>
+    <!-- Unified obsidian-emerald canvas -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06120E"/>
+      <stop offset="52%" stop-color="#0A1D17"/>
+      <stop offset="100%" stop-color="#102A21"/>
+    </linearGradient>
+
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#1B4335" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.36"/>
+    </linearGradient>
+
+    <radialGradient id="aurora" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#06120E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="arc-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.42"/>
+    </linearGradient>
+
+    <linearGradient id="arc-b" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6EE7B7" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0.35"/>
+    </linearGradient>
+
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A7F3D0" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#1D4B3B" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect x="1" y="1" width="1198" height="474" rx="16"/>
+    </clipPath>
+
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+    .aurora-breathe { transform-origin: 985px 158px; animation: breathe 8s ease-in-out infinite; }
+    .ring-rotate { transform-origin: 985px 158px; animation: slowSpin 48s linear infinite; }
+    .core-breathe { transform-origin: 985px 158px; animation: corePulse 5.5s ease-in-out infinite; }
+    .top-sheen { animation: sheenMove 10s cubic-bezier(0.65, 0, 0.35, 1) infinite; }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 0.82; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.06); }
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    @keyframes sheenMove {
+      0% { transform: translateX(-240px); opacity: 0; }
+      18% { opacity: 1; }
+      78% { opacity: 1; }
+      100% { transform: translateX(1240px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect x="0" y="0" width="1200" height="476" fill="url(#bg)"/>
+    <circle class="aurora-breathe" cx="985" cy="158" r="285" fill="url(#aurora)"/>
+    <rect class="top-sheen" x="0" y="1" width="220" height="1.6" fill="url(#sheen)"/>
+
+    <!-- ================= HERO TOP ZONE ================= -->
+    <text x="72" y="128" class="sans" fill="#F4F8F6" font-size="44" font-weight="600" letter-spacing="-0.9">Muhammad Iqbal Tri Mulyono</text>
+
+    <text x="72" y="168" class="sans" fill="#6EE7B7" font-size="15.5" font-weight="500" letter-spacing="0.35">
+      Full Stack Developer <tspan fill="#356855">&#160;&#183;&#160;</tspan> Mobile Developer <tspan fill="#356855">&#160;&#183;&#160;</tspan> Data Analyst
+    </text>
+
+    <line x1="72" y1="196" x2="122" y2="196" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+
+    <text x="72" y="230" class="sans" fill="#9BB5A8" font-size="16" font-weight="400" letter-spacing="0.15">
+      Crafting digital products with purpose and precision.
+    </text>
+
+    <!-- Minimalist Futuristic Orbital Sculpture (Right) -->
+    <g>
+      <circle cx="985" cy="158" r="106" fill="none" stroke="#34D399" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="985" cy="158" r="72" fill="none" stroke="#34D399" stroke-opacity="0.2" stroke-width="1"/>
+      <circle class="ring-rotate" cx="985" cy="158" r="106" fill="none" stroke="#6EE7B7" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="36 48 12 64" stroke-linecap="round"/>
+
+      <g transform="rotate(-24 985 158)">
+        <ellipse cx="985" cy="158" rx="110" ry="37" fill="none" stroke="url(#arc-a)" stroke-width="1.1"/>
+        <circle r="2.6" fill="#A7F3D0" filter="url(#glow)">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 875 158 A 110 37 0 1 0 1095 158 A 110 37 0 1 0 875 158"/>
+        </circle>
+      </g>
+
+      <g transform="rotate(24 985 158)">
+        <ellipse cx="985" cy="158" rx="110" ry="37" fill="none" stroke="url(#arc-b)" stroke-width="1.1"/>
+        <circle r="2.3" fill="#34D399" filter="url(#glow)">
+          <animateMotion dur="13s" repeatCount="indefinite" path="M 1095 158 A 110 37 0 1 1 875 158 A 110 37 0 1 1 1095 158"/>
+        </circle>
+      </g>
+
+      <g class="core-breathe">
+        <circle cx="985" cy="158" r="14" fill="#10B981" fill-opacity="0.18" filter="url(#glow)"/>
+        <polygon points="985,149 994,158 985,167 976,158" fill="#A7F3D0" fill-opacity="0.92"/>
+      </g>
+    </g>
+
+    <!-- Seamless Internal Divider -->
+    <line x1="72" y1="302" x2="1128" y2="302" stroke="url(#rule-grad)" stroke-width="1"/>
+
+    <!-- ================= INTEGRATED ABOUT ZONE ================= -->
+    <g transform="translate(72, 344)">
+      <text x="0" y="0" class="sans" fill="#E3EFE8" font-size="15.5" font-weight="400">
+        I'm <tspan fill="#FFFFFF" font-weight="600">Iqbal</tspan>, a <tspan fill="#6EE7B7" font-weight="500">Full Stack Developer</tspan>, <tspan fill="#6EE7B7" font-weight="500">Mobile Developer</tspan>,
+      </text>
+      <text x="0" y="25" class="sans" fill="#C4D8CD" font-size="15" font-weight="400">
+        and <tspan fill="#6EE7B7" font-weight="500">Data Analyst</tspan>. I build useful, reliable digital products that
+      </text>
+      <text x="0" y="50" class="sans" fill="#C4D8CD" font-size="15" font-weight="400">
+        connect thoughtful design with real business needs.
+      </text>
+    </g>
+
+    <line x1="598" y1="332" x2="598" y2="416" stroke="#183A2E" stroke-width="1"/>
+
+    <g transform="translate(632, 344)">
+      <text x="0" y="0" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        My work spans web and mobile applications, operational systems,
+      </text>
+      <text x="0" y="25" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        and data analytics — from simplifying everyday workflows to
+      </text>
+      <text x="0" y="50" class="sans" fill="#9BB5A8" font-size="15" font-weight="400">
+        turning business data into clear, actionable insights.
+      </text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="474" rx="16" fill="none" stroke="url(#border)" stroke-width="1"/>
+</svg>

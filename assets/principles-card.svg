@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" role="img" aria-labelledby="title desc">
+  <title id="title">Working Principles — Muhammad Iqbal Tri Mulyono</title>
+  <desc id="desc">Understand the problem. Build with care. Refine with evidence.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06120E"/>
+      <stop offset="55%" stop-color="#0A1D17"/>
+      <stop offset="100%" stop-color="#102A21"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#1A4235" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="flow-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#6EE7B7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.15"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="1198" height="202" rx="16"/>
+    </clipPath>
+    <filter id="bloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+    .node-1 { animation: pNode1 9s ease-in-out infinite; }
+    .node-2 { animation: pNode2 9s ease-in-out infinite; }
+    .node-3 { animation: pNode3 9s ease-in-out infinite; }
+    @keyframes pNode1 {
+      0%, 5%, 28% { fill: #A7F3D0; r: 4.2; }
+      35%, 95%, 100% { fill: #2B6550; r: 3; }
+    }
+    @keyframes pNode2 {
+      0%, 30%, 66%, 100% { fill: #2B6550; r: 3; }
+      38%, 58% { fill: #A7F3D0; r: 4.2; }
+    }
+    @keyframes pNode3 {
+      0%, 62%, 100% { fill: #2B6550; r: 3; }
+      70%, 92% { fill: #A7F3D0; r: 4.2; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="204" fill="url(#bg)"/>
+
+    <!-- Subtle vertical architectural dividers -->
+    <line x1="400" y1="30" x2="400" y2="148" stroke="#173A2E" stroke-width="1"/>
+    <line x1="800" y1="30" x2="800" y2="148" stroke="#173A2E" stroke-width="1"/>
+
+    <!-- Principle 1 -->
+    <g transform="translate(42, 54)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="18.5" font-weight="600" letter-spacing="-0.2">Understand the problem.</text>
+      <text x="0" y="34" class="sans" fill="#9EB9AA" font-size="14">Start with the context, the people,</text>
+      <text x="0" y="56" class="sans" fill="#9EB9AA" font-size="14">and the outcome that matters.</text>
+    </g>
+
+    <!-- Principle 2 -->
+    <g transform="translate(436, 54)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="18.5" font-weight="600" letter-spacing="-0.2">Build with care.</text>
+      <text x="0" y="34" class="sans" fill="#9EB9AA" font-size="14">Translate clear thinking into accessible</text>
+      <text x="0" y="56" class="sans" fill="#9EB9AA" font-size="14">design, maintainable code, and reliable</text>
+      <text x="0" y="78" class="sans" fill="#9EB9AA" font-size="14">experiences.</text>
+    </g>
+
+    <!-- Principle 3 -->
+    <g transform="translate(834, 54)">
+      <text x="0" y="0" class="sans" fill="#F4F8F6" font-size="18.5" font-weight="600" letter-spacing="-0.2">Refine with evidence.</text>
+      <text x="0" y="34" class="sans" fill="#9EB9AA" font-size="14">Learn from real use, measure the impact,</text>
+      <text x="0" y="56" class="sans" fill="#9EB9AA" font-size="14">and improve the details over time.</text>
+    </g>
+
+    <!-- Continuous Flowing Kinetic Emerald Line Across All 3 Stages -->
+    <g>
+      <path d="M 42 172 L 1158 172" stroke="url(#flow-line)" stroke-width="1.2"/>
+      <circle class="node-1" cx="42" cy="172" r="3.2" fill="#A7F3D0"/>
+      <circle class="node-2" cx="436" cy="172" r="3.2" fill="#2B6550"/>
+      <circle class="node-3" cx="834" cy="172" r="3.2" fill="#2B6550"/>
+      <circle r="3" fill="#ECFDF5" filter="url(#bloom)">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 42 172 L 1158 172"/>
+      </circle>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="202" rx="16" fill="none" stroke="url(#border)" stroke-width="1"/>
+</svg>

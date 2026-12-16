@@ -40,41 +40,19 @@
 
 ## Tools of the trade
 
-<details open>
-<summary><strong>Web, Mobile &amp; Databases</strong></summary>
-<br />
-
-| Discipline | Technologies &amp; tools |
-| :--- | :--- |
-| Backend | `PHP` `Laravel` `Node.js` `REST API` |
-| Frontend | `React` `Next.js` `JavaScript` `Tailwind CSS` `Bootstrap` `HTML` `CSS` |
-| Mobile | `Flutter` `Dart` |
-| Databases | `PostgreSQL` `MySQL` |
-
-</details>
-
-<details>
-<summary><strong>Data, Design &amp; Workflow</strong></summary>
-<br />
-
-| Discipline | Technologies &amp; tools |
-| :--- | :--- |
-| Data &amp; reporting | `Excel` `Power Pivot` `Power BI` `Python` `Macros / VBA` |
-| Design | `Figma` `Adobe Photoshop` `Adobe Illustrator` |
-| Development | `Git` `GitHub` `VS Code` `Postman` `Laragon` |
-| AI assistance | `OpenAI Codex` `Claude` |
-
-</details>
+<p align="center">
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-engineering.svg" width="49%" alt="Web, Mobile & Databases: PHP, Laravel, Node.js, REST API, React, Next.js, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS, Flutter, Dart, PostgreSQL, MySQL" /></a>
+  &nbsp;
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-workflow.svg" width="49%" alt="Data, Design & Workflow: Excel, Power Pivot, Power BI, Python, Macros / VBA, Figma, Adobe Photoshop, Adobe Illustrator, Git, GitHub, VS Code, Postman, Laragon, OpenAI Codex, Claude" /></a>
+</p>
 
 <br />
 
 ## Working principles
 
-**Understand the problem.** Start with the context, the people, and the outcome that matters.
-
-**Build with care.** Translate clear thinking into accessible design, maintainable code, and reliable experiences.
-
-**Refine with evidence.** Learn from real use, measure the impact, and improve the details over time.
+<p align="center">
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#principles"><img src="assets/principles-card.svg" width="100%" alt="Working principles: Understand the problem. Build with care. Refine with evidence." /></a>
+</p>
 
 <br />
 

@@ -275,7 +275,7 @@
         "Seamless integration with operational APIs and field workflows",
         "Consistent performance across Android and iOS devices",
       ],
-      stack: ["Flutter", "Dart", "REST API", "Mobile UI"],
+      stack: ["Flutter", "Dart", "Kotlin", "REST API", "Mobile UI"],
       link: "https://github.com/miqbaltrim?tab=repositories&language=dart",
       linkText: "Explore mobile repositories",
     },

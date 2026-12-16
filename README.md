@@ -27,9 +27,16 @@
 ### Tools of the trade
 
 <p align="center">
-  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-engineering.svg" width="49%" alt="Web, Mobile &amp; Databases: PHP, Laravel, Node.js, REST API, React, Next.js, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS, Flutter, Dart, PostgreSQL, MySQL" /></a>
-  &nbsp;
-  <a href="https://miqbaltrim.github.io/miqbaltrim/#tools"><img src="assets/tools-workflow.svg" width="49%" alt="Data, Design &amp; Workflow: Excel, Power Pivot, Power BI, Python, Macros / VBA, Figma, Adobe Photoshop, Adobe Illustrator, Git, GitHub, VS Code, Postman, Laragon, OpenAI Codex, Claude" /></a>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,react,nextjs,js,tailwind,bootstrap,html,css,flutter,dart,kotlin,postgres&theme=dark&perline=14" height="48" alt="PHP, Laravel, Node.js, React, Next.js, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS, Flutter, Dart, Kotlin, PostgreSQL" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,python,figma,ps,ai,git,github,vscode,postman&theme=dark&perline=9" height="48" alt="MySQL, Python, Figma, Photoshop, Illustrator, Git, GitHub, VS Code, Postman" />
+  &nbsp;<img src="assets/excel-logo.svg" height="48" alt="Microsoft Excel" />
+  &nbsp;<img src="assets/power-bi-logo.svg" height="48" alt="Microsoft Power BI" />
+  &nbsp;<img src="assets/power-pivot-logo.svg" height="48" alt="Microsoft Power Pivot" />
+  &nbsp;<img src="assets/macros-logo.svg" height="48" alt="Excel Macros / VBA" />
+  &nbsp;<img src="assets/codex-logo.png" height="48" alt="OpenAI Codex" />
 </p>
 
 ### Working principles

@@ -81,7 +81,7 @@
     <line x1="32" y1="166" x2="548" y2="166" stroke="#183A2E" stroke-width="1"/>
 
     <text x="32" y="198" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
-      Flutter <tspan fill="#336251">&#160;&#183;&#160;</tspan> Dart <tspan fill="#336251">&#160;&#183;&#160;</tspan> Mobile UI
+      Flutter <tspan fill="#336251">&#160;&#183;&#160;</tspan> Dart <tspan fill="#336251">&#160;&#183;&#160;</tspan> Kotlin <tspan fill="#336251">&#160;&#183;&#160;</tspan> Mobile UI
     </text>
     <text x="548" y="198" class="sans" fill="#A7F3D0" font-size="13" font-weight="500" text-anchor="end">Explore &#8599;</text>
   </g>

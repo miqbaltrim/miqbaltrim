@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Iqbal Tri Mulyono — Full Stack, Mobile &amp; Data Analyst</title>
+  <meta name="description" content="Full Stack Developer, Mobile Developer, and Data Analyst crafting digital products with purpose and precision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/portfolio.css" />
+</head>
+<body>
+  <div id="cursor-glow" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="topbar">
+      <a class="brand" href="#top">Muhammad Iqbal</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#practice">Practice</a>
+        <a href="#tools">Tools</a>
+        <a href="#principles">Principles</a>
+      </nav>
+    </header>
+
+    <!-- Futuristic Interactive Hero -->
+    <section id="top" class="hero">
+      <div class="hero-copy">
+        <h1 class="hero-name">Muhammad Iqbal Tri Mulyono</h1>
+        <div class="hero-roles">
+          <span>Full Stack Developer</span>
+          <span class="sep">&middot;</span>
+          <span>Mobile Developer</span>
+          <span class="sep">&middot;</span>
+          <span>Data Analyst</span>
+        </div>
+        <div class="hero-divider"></div>
+        <p class="hero-tagline">
+          Crafting digital products with purpose and precision.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/miqbaltrim?tab=repositories" target="_blank" rel="noopener">
+            Explore repositories &rarr;
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/muhammadiqbal-3m" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/ibaal.te/" target="_blank" rel="noopener">
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <canvas id="orbital-canvas" aria-label="Interactive 3D emerald geometry. Drag to rotate."></canvas>
+        <span id="stage-hint" class="stage-hint">Drag to rotate</span>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="section-header">
+        <h2 class="section-title">About</h2>
+      </div>
+      <div class="about-grid spotlight-card">
+        <p>
+          I'm <strong>Iqbal</strong>, a Full Stack Developer, Mobile Developer, and Data Analyst.
+          I build useful, reliable digital products that connect thoughtful design with real business needs.
+        </p>
+        <p>
+          My work spans web and mobile applications, operational systems, and data analytics — from simplifying
+          everyday workflows to turning business data into clear, actionable insights.
+        </p>
+      </div>
+    </section>
+
+    <!-- Areas of Practice (Clickable for Popup Details) -->
+    <section id="practice" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Areas of practice</h2>
+        <span class="section-subtitle">Click any card to explore</span>
+      </div>
+
+      <div class="practice-grid">
+        <button type="button" class="spotlight-card practice-card" data-practice="web">
+          <div class="practice-top">
+            <div>
+              <h3>Web &amp; Business Systems</h3>
+              <p>Web applications and backend services for everyday operations, including ERP, SFA, budgeting, approval workflows, and automation.</p>
+            </div>
+            <span class="practice-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Laravel</span>
+            <span class="chip">PHP</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">REST API</span>
+          </div>
+        </button>
+
+        <button type="button" class="spotlight-card practice-card" data-practice="mobile">
+          <div class="practice-top">
+            <div>
+              <h3>Mobile Applications</h3>
+              <p>Cross-platform applications with clear interfaces and reliable connections to business systems.</p>
+            </div>
+            <span class="practice-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Flutter</span>
+            <span class="chip">Dart</span>
+            <span class="chip">Mobile UI</span>
+          </div>
+        </button>
+
+        <button type="button" class="spotlight-card practice-card" data-practice="data">
+          <div class="practice-top">
+            <div>
+              <h3>Data &amp; Analytics</h3>
+              <p>Dashboards, reporting, and automation that make complex business data easier to understand and use.</p>
+            </div>
+            <span class="practice-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Excel</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">Power Pivot</span>
+            <span class="chip">Python</span>
+            <span class="chip">VBA</span>
+          </div>
+        </button>
+
+        <button type="button" class="spotlight-card practice-card" data-practice="design">
+          <div class="practice-top">
+            <div>
+              <h3>Interface &amp; Visual Design</h3>
+              <p>Considered interfaces and visual identities that balance clarity, usability, and character.</p>
+            </div>
+            <span class="practice-arrow" aria-hidden="true">&#8599;</span>
+          </div>
+          <div class="chip-row">
+            <span class="chip">Figma</span>
+            <span class="chip">Photoshop</span>
+            <span class="chip">Illustrator</span>
+            <span class="chip">UI &amp; UX</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Tools of the Trade (Interactive Filter) -->
+    <section id="tools" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Tools of the trade</h2>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter tools by category">
+        <div id="filter-indicator" class="filter-indicator" aria-hidden="true"></div>
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="engineering">Engineering</button>
+        <button type="button" class="filter-btn" data-filter="data">Data &amp; BI</button>
+        <button type="button" class="filter-btn" data-filter="workflow">Design &amp; Workflow</button>
+      </div>
+
+      <div class="tools-grid">
+        <div class="spotlight-card tool-group" data-category="engineering">
+          <div class="tool-group-label">Backend</div>
+          <div class="chip-row">
+            <span class="chip">PHP</span>
+            <span class="chip">Laravel</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">REST API</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="engineering">
+          <div class="tool-group-label">Frontend</div>
+          <div class="chip-row">
+            <span class="chip">React</span>
+            <span class="chip">Next.js</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Tailwind CSS</span>
+            <span class="chip">Bootstrap</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="engineering">
+          <div class="tool-group-label">Mobile</div>
+          <div class="chip-row">
+            <span class="chip">Flutter</span>
+            <span class="chip">Dart</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="engineering">
+          <div class="tool-group-label">Databases</div>
+          <div class="chip-row">
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">MySQL</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="data">
+          <div class="tool-group-label">Data &amp; reporting</div>
+          <div class="chip-row">
+            <span class="chip">Excel</span>
+            <span class="chip">Power Pivot</span>
+            <span class="chip">Power BI</span>
+            <span class="chip">Python</span>
+            <span class="chip">Macros / VBA</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="workflow">
+          <div class="tool-group-label">Design</div>
+          <div class="chip-row">
+            <span class="chip">Figma</span>
+            <span class="chip">Adobe Photoshop</span>
+            <span class="chip">Adobe Illustrator</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="workflow">
+          <div class="tool-group-label">Development</div>
+          <div class="chip-row">
+            <span class="chip">Git</span>
+            <span class="chip">GitHub</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Postman</span>
+            <span class="chip">Laragon</span>
+          </div>
+        </div>
+
+        <div class="spotlight-card tool-group" data-category="workflow">
+          <div class="tool-group-label">AI assistance</div>
+          <div class="chip-row">
+            <span class="chip">OpenAI Codex</span>
+            <span class="chip">Claude</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Principles -->
+    <section id="principles" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Working principles</h2>
+      </div>
+      <div class="principles-grid">
+        <article class="spotlight-card principle-card">
+          <h3>Understand the problem.</h3>
+          <p>Start with the context, the people, and the outcome that matters.</p>
+        </article>
+        <article class="spotlight-card principle-card">
+          <h3>Build with care.</h3>
+          <p>Translate clear thinking into accessible design, maintainable code, and reliable experiences.</p>
+        </article>
+        <article class="spotlight-card principle-card">
+          <h3>Refine with evidence.</h3>
+          <p>Learn from real use, measure the impact, and improve the details over time.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>Thoughtful design. Reliable engineering. Meaningful outcomes.</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/muhammadiqbal-3m" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/miqbaltrim" target="_blank" rel="noopener">@miqbaltrim</a>
+        <a href="https://www.instagram.com/ibaal.te/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Interactive Practice Detail Modal -->
+  <div id="modal-backdrop" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h3 id="modal-title"></h3>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <p id="modal-desc" class="modal-desc"></p>
+      <ul id="modal-list" class="modal-list"></ul>
+      <div id="modal-stack" class="chip-row"></div>
+      <div class="modal-footer">
+        <a id="modal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/portfolio.js"></script>
+</body>
+</html>

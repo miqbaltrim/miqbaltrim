@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://miqbaltrim.github.io/miqbaltrim/">Interactive profile</a>
+  &nbsp; &middot; &nbsp;
   <a href="https://github.com/miqbaltrim?tab=repositories">Explore repositories</a>
   &nbsp; &middot; &nbsp;
   <a href="https://www.linkedin.com/in/muhammadiqbal-3m">LinkedIn</a>

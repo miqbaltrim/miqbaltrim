@@ -16,59 +16,25 @@
 
 ## About
 
-I'm **Iqbal**, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs.
-
-My work spans web and mobile applications, operational systems, and data analytics — from simplifying everyday workflows to turning business data into clear, actionable insights.
+<p align="center">
+  <img src="assets/about-card.svg" width="100%" alt="I'm Iqbal, a Full Stack Developer, Mobile Developer, and Data Analyst. I build useful, reliable digital products that connect thoughtful design with real business needs." />
+</p>
 
 <br />
 
 ## Areas of practice
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>Web &amp; Business Systems</h3>
-<p>Web applications and backend services for everyday operations, including ERP, SFA, budgeting, approval workflows, and automation.</p>
-<details>
-<summary>Explore stack &amp; repositories</summary>
-<br />
-<p><code>Laravel</code> &nbsp; <code>PHP</code> &nbsp; <code>JavaScript</code> &nbsp; <code>REST API</code></p>
-<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=php">View web repositories &rarr;</a></p>
-</details>
-</td>
-<td width="50%" valign="top">
-<h3>Mobile Applications</h3>
-<p>Cross-platform applications with clear interfaces and reliable connections to business systems.</p>
-<details>
-<summary>Explore stack &amp; repositories</summary>
-<br />
-<p><code>Flutter</code> &nbsp; <code>Dart</code> &nbsp; <code>Mobile UI</code></p>
-<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=dart">View mobile repositories &rarr;</a></p>
-</details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>Data &amp; Analytics</h3>
-<p>Dashboards, reporting, and automation that make complex business data easier to understand and use.</p>
-<details>
-<summary>Explore stack &amp; repositories</summary>
-<br />
-<p><code>Excel</code> &nbsp; <code>Power BI</code> &nbsp; <code>Power Pivot</code> &nbsp; <code>Python</code> &nbsp; <code>VBA</code></p>
-<p><a href="https://github.com/miqbaltrim?tab=repositories&q=&type=&language=python">View data repositories &rarr;</a></p>
-</details>
-</td>
-<td width="50%" valign="top">
-<h3>Interface &amp; Visual Design</h3>
-<p>Considered interfaces and visual identities that balance clarity, usability, and character.</p>
-<details>
-<summary>Explore tools</summary>
-<br />
-<p><code>Figma</code> &nbsp; <code>Photoshop</code> &nbsp; <code>Illustrator</code> &nbsp; <code>UI &amp; UX</code></p>
-</details>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=php"><img src="assets/card-web.svg" width="49%" alt="Web & Business Systems — Laravel, PHP, JavaScript, REST API" /></a>
+  &nbsp;
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=dart"><img src="assets/card-mobile.svg" width="49%" alt="Mobile Applications — Flutter, Dart, Mobile UI" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/miqbaltrim?tab=repositories&language=python"><img src="assets/card-data.svg" width="49%" alt="Data & Analytics — Excel, Power BI, Power Pivot, Python, VBA" /></a>
+  &nbsp;
+  <a href="https://miqbaltrim.github.io/miqbaltrim/#practice"><img src="assets/card-design.svg" width="49%" alt="Interface & Visual Design — Figma, Photoshop, Illustrator, UI & UX" /></a>
+</p>
 
 <br />
 

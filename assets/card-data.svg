@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-labelledby="title desc">
+  <title id="title">Data &amp; Analytics</title>
+  <desc id="desc">Dashboards, reporting, and automation that make complex business data easier to understand and use.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07130F"/>
+      <stop offset="60%" stop-color="#0B1F18"/>
+      <stop offset="100%" stop-color="#112B22"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1C4638" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#07130F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="area-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="578" height="230" rx="16"/>
+    </clipPath>
+    <filter id="bloom" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, Helvetica, Arial, sans-serif; }
+    .area-pulse { animation: areaBreathe 5.5s ease-in-out infinite; }
+    @keyframes areaBreathe {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="580" height="232" fill="url(#bg)"/>
+    <rect width="580" height="232" fill="url(#glow)"/>
+
+    <!-- Kinetic Spline Data Visualization (Right) -->
+    <g transform="translate(422, 46)">
+      <!-- Subtle horizontal baseline -->
+      <line x1="0" y1="74" x2="122" y2="74" stroke="#1E4B3B" stroke-width="1"/>
+      <line x1="0" y1="42" x2="122" y2="42" stroke="#183A2E" stroke-width="0.8" stroke-dasharray="3 5"/>
+      <!-- Soft gradient area under spline -->
+      <path class="area-pulse" d="M 4 64 C 24 58, 34 26, 56 34 C 78 42, 92 10, 118 14 L 118 74 L 4 74 Z" fill="url(#area-grad)"/>
+      <!-- Crisp luminous emerald spline -->
+      <path d="M 4 64 C 24 58, 34 26, 56 34 C 78 42, 92 10, 118 14" fill="none" stroke="#6EE7B7" stroke-width="2" stroke-linecap="round"/>
+      <!-- Live glowing tracer gliding smoothly along spline -->
+      <circle r="3.4" fill="#ECFDF5" filter="url(#bloom)">
+        <animateMotion dur="5.8s" repeatCount="indefinite" path="M 4 64 C 24 58, 34 26, 56 34 C 78 42, 92 10, 118 14"/>
+      </circle>
+    </g>
+
+    <!-- Copy -->
+    <text x="32" y="54" class="sans" fill="#F4F8F6" font-size="21" font-weight="600" letter-spacing="-0.3">Data &amp; Analytics</text>
+
+    <text x="32" y="92" class="sans" fill="#9EB9AA" font-size="14">Dashboards, reporting, and automation</text>
+    <text x="32" y="114" class="sans" fill="#9EB9AA" font-size="14">that make complex business data easier</text>
+    <text x="32" y="136" class="sans" fill="#9EB9AA" font-size="14">to understand and act on.</text>
+
+    <line x1="32" y1="166" x2="548" y2="166" stroke="#183A2E" stroke-width="1"/>
+
+    <text x="32" y="198" class="sans" fill="#6EE7B7" font-size="12.5" font-weight="500">
+      Excel <tspan fill="#336251">&#160;&#183;&#160;</tspan> Power BI <tspan fill="#336251">&#160;&#183;&#160;</tspan> Power Pivot <tspan fill="#336251">&#160;&#183;&#160;</tspan> Python <tspan fill="#336251">&#160;&#183;&#160;</tspan> VBA
+    </text>
+    <text x="548" y="198" class="sans" fill="#A7F3D0" font-size="13" font-weight="500" text-anchor="end">Explore &#8599;</text>
+  </g>
+
+  <rect x="1" y="1" width="578" height="230" rx="16" fill="none" stroke="url(#border)" stroke-width="1"/>
+</svg>
